@@ -21,11 +21,15 @@ The existing `prod` push workflow now **builds and uploads an artifact only**, w
 
 ## Deployment: exclusive coordinator slot only
 
-`bash scripts/deploy-image.sh .local-build-artifacts/release-UNIQUE root@134.209.222.77`
+`SPYFALL_DEPLOY_SLOT=approved bash scripts/deploy-image.sh .local-build-artifacts/release-UNIQUE root@134.209.222.77`
 
 Use existing admin SSH credentials and a preverified known-host entry; strict host checking is enabled. Do not run while another app deploys. No production Next compilation occurs.
 
 The script checks local/remote archive SHA256 and requires disk space greater than **twice the archive size plus 2 GiB** (archive + conservative loaded-layer allowance + reserve), plus **600 MiB available RAM** for brief runtime overlap. These are gates, not guarantees; inspect current memory/disk and sibling container health immediately before the slot. Recheck after loading if circumstances change; do not prune or change host settings to force a deployment.
+
+The long remote sequence runs independently under `nohup` in a private `/root/spyfall-deploy-job-TIMESTAMP` directory with `deploy.log` and an `exit-code` completion marker. Use an adequate polling/harness timeout. If SSH or polling stops, **inspect that job and container state before retrying**; disconnection does not mean deployment stopped. Do not launch duplicate jobs.
+
+Before switching it records the actual effective proxy mapping (configured map, falling back to detected map), explicitly preserves those same app-only mappings with `dokku ports:set`, and verifies them after import and rollback. Spyfall preflight detected `http:80:5000 https:443:5000`; do not infer public ports from image EXPOSE. This prevents image-import port inference from routing the public domain to the wrong app.
 
 Before switching it creates a private `/root/spyfall-preimage-TIMESTAMP` source bundle with all refs, verifies the existing `prod` ref and bundle, and protects the actual old running image with `dokku/spyfall:rollback-TIMESTAMP`. Missing recoverable refs fail closed. It loads the archive, verifies the exact source image ID/revision, then calls `dokku git:from-image spyfall UNIQUE_TAG`.
 
