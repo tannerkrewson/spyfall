@@ -30,8 +30,8 @@ Looking ahead, I'd like to eventually redo all of the stylings with a React comp
 
 #### Instructions
 
-1. Install [Node.js](https://nodejs.org/)
-2. `npm install`
+1. Install [Node.js](https://nodejs.org/) 22.23.4 (pinned in `.node-version`; with mise, run `mise install node@22.23.4` and prefix commands with `mise exec node@22.23.4 --`)
+2. `npm ci`
 3. `npm run dev`
 4. Open `localhost:3000` in your browser
 5. Create any pull requests against the `dev` branch
