@@ -1,41 +1,39 @@
-name: CD
+name: Build deployment image off-host
 
 on:
   push:
     branches:
       - prod
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: spyfall-offhost-image
+  cancel-in-progress: false
 
 jobs:
   build:
     runs-on: ubuntu-latest
-
+    timeout-minutes: 30
     steps:
-      # - uses: CamiloGarciaLaRotta/watermelon-http-client@v1
-      #   id: request
-      #   with:
-      #     url: "https://spyfall.tannerkrewson.com/lock"
-      #     method: post
-      #     headers: '{"Content-Type": "application/json" }'
-      #     data: '{ "password": "${{ secrets.ADMIN_PASSWORD }}" }'
-
-      # - name: Print the response code of the lock
-      #   run: echo ${{ steps.request.outputs.status }}
-      #   shell: bash
-
-      # - name: Wait 10 minutes for in-progress games to finish up (wait 8m + 2m for deploy)
-      #   uses: jakejarvis/wait-action@v0.1.0
-      #   with:
-      #     time: "8m"
-
       - uses: actions/checkout@v4
+      - name: Install Podman if unavailable
+        run: |
+          if ! command -v podman >/dev/null; then
+            sudo apt-get update
+            sudo apt-get install -y podman
+          fi
+      - name: Build and smoke-test committed source off-host
+        run: bash scripts/build-image.sh "$GITHUB_WORKSPACE/.local-build-artifacts/ci-image"
+      - uses: actions/upload-artifact@v4
         with:
-          ref: "prod"
-          fetch-depth: "0"
+          name: spyfall-image-${{ github.sha }}
+          path: .local-build-artifacts/ci-image/
+          include-hidden-files: true
+          compression-level: 0
+          retention-days: 7
 
-      - name: Dokku deploy
-        uses: dokku/github-action@v1
-        with:
-          git_push_flags: "--force"
-          git_remote_url: "ssh://dokku@134.209.222.77:22/spyfall"
-          ssh_private_key: ${{ secrets.PRIVATE_KEY }}
-          branch: "prod"
+# Build/artifact only. Never push source to Dokku or compile on the shared host.
+# Deploy a reviewed artifact using scripts/deploy-image.sh in an exclusive slot.

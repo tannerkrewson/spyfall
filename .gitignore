@@ -14,6 +14,7 @@
 
 # production
 /build
+/.local-build-artifacts/
 
 # misc
 .DS_Store
