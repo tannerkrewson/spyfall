@@ -162,7 +162,7 @@ class Game {
 	setName = (newPlayer) => (name) => {
 		const validLength = name.length > 1 && name.length <= 24;
 
-		if (!this.isNameTaken(name) && validLength) {
+		if (validLength && (name === newPlayer.name || !this.isNameTaken(name))) {
 			newPlayer.name = name;
 		} else {
 			newPlayer.name = "";
