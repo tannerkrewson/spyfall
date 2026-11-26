@@ -75,6 +75,11 @@
 		"gas station": "پمپ بنزین",
 		"harbor docks": "بندرگاه",
 		"sightseeing bus": "اتوبوس گردشگری",
+		"amusement park": "پارک",
+		"gaming convention": "کنفرانس بردگیم",
+		"ice hockey stadium": "سالن هاکی",
+		"night club": "کلوپ شبانه",
+		"zoo": "باغ وحش",
 		"roles": {
 			"airplane": {
 				"first class passenger": "مسافر درجه یک",
@@ -562,6 +567,63 @@
 				"flower seller": "گل فروش",
 				"grave digger": "گور کن",
 				"gothic girl": "یه دختری که باباش مرده"
+			},
+			"amusement park": {
+				"ride operator": "بلیت فروش شهربازی",
+				"parent": "پدر",
+				"food vendor": "فلافل فروش",
+				"cashier": "صندوق دار",
+				"happy child": "بچه آروم",
+				"annoying child": "بچه شیطون",
+				"teenager": "نوجوان",
+				"janitor": "نظافتچی",
+				"security guard": "مامور پلیس"
+			},
+			"gaming convention": {
+				"blogger": "صاحب وبلاگ",
+				"cosplayer": "کاسپلیر",
+				"gamer": "بازیکن",
+				"exhibitor": "صاحب نمایشگاه",
+				"collector": "کالکتور بازی",
+				"child": "بچه",
+				"security guard": "نگهبان پلیس",
+				"geek": "عاشق بازی",
+				"shy person": "خجالتی",
+				"famous person": "مشهور"
+			},
+			"ice hockey stadium": {
+				"hockey fan": "تماشاچی",
+				"medic": "دكتر",
+				"hockey player": "بازیکن هاکی",
+				"food vendor": "غذا فروش",
+				"security guard": "مامور پلیس",
+				"goaltender": "دروازه بان",
+				"coach": "مربی",
+				"referee": "داور",
+				"spectator": "مشاهد"
+			},
+			"night club": {
+				"regular": "مشتری",
+				"bartender": "موظف بار",
+				"security guard": "مامور پلیس",
+				"dancer": "رقاص",
+				"pick-up artist": "رقاص حرفه ای",
+				"party girl": "بدکاره",
+				"model": "مانکن",
+				"muscly guy": "عضلانی",
+				"drunk person": "سگ مست",
+				"shy person": "خجالتی"
+			},
+			"zoo": {
+				"zookeeper": "کارگر",
+				"visitor": "بازدید کننده",
+				"photographer": "عکاس",
+				"child": "بچه",
+				"veterinarian": "دامپزشک",
+				"tourist": "توریست",
+				"food vendor": "غذا فروش",
+				"cashier": "صندوق دار",
+				"researcher": "محقق حیوانات"
 			}
 		}
 	}

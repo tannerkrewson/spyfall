@@ -74,6 +74,11 @@
 		"gas station": "Benzínová pumpa",
 		"harbor docks": "Prístav",
 		"sightseeing bus": "Vyhliadková jazda autobusom",
+		"amusement park": "Zábavný park",
+		"gaming convention": "Herná konferencia",
+		"ice hockey stadium": "Hokejový štadión",
+		"night club": "Nočný klub",
+		"zoo": "Zoologická záhrada",
 		"roles": {
 			"airplane": {
 				"first class passenger": "Pasažier prvej triedy",
@@ -537,6 +542,63 @@
 				"tour guide": "Sprievodca",
 				"photographer": "Fotograf",
 				"lost person": "Stratená osoba"
+			},
+			"amusement park": {
+				"ride operator": "Kolotočiar",
+				"parent": "Rodič",
+				"food vendor": "Predavač jedla",
+				"cashier": "Pokladníčka",
+				"happy child": "Veselé dieťa",
+				"annoying child": "Otravné dieťa",
+				"teenager": "Puberťák",
+				"janitor": "Upratovačka",
+				"security guard": "Ochranka"
+			},
+			"gaming convention": {
+				"blogger": "Blogger",
+				"cosplayer": "Cosplayer",
+				"gamer": "Hráč",
+				"exhibitor": "Streamer",
+				"collector": "Zberateľ",
+				"child": "Dieťa",
+				"security guard": "Ochranka",
+				"geek": "Geek",
+				"shy person": "Plachá osoba",
+				"famous person": "Slávna osobnosť"
+			},
+			"ice hockey stadium": {
+				"hockey fan": "Hokejový fanúšik",
+				"medic": "Zdravotník",
+				"hockey player": "Hokejista",
+				"food vendor": "Predavač jedla",
+				"security guard": "Ochranka",
+				"goaltender": "Brankár",
+				"coach": "Tréner",
+				"referee": "Rozhodca",
+				"spectator": "Divák"
+			},
+			"night club": {
+				"regular": "Pravidelný návštevník",
+				"bartender": "Barman",
+				"security guard": "Ochranka",
+				"dancer": "Tanečník",
+				"pick-up artist": "Zvodca",
+				"party girl": "Party dievča",
+				"model": "Modelka",
+				"muscly guy": "Svalovec",
+				"drunk person": "Opilec",
+				"shy person": "Hanblivá osoba"
+			},
+			"zoo": {
+				"zookeeper": "Ošetrovateľ",
+				"visitor": "Návštevník",
+				"photographer": "Fotograf",
+				"child": "Dieťa",
+				"veterinarian": "Veterinár",
+				"tourist": "Turista",
+				"food vendor": "Predavač jedla",
+				"cashier": "Pokladníčka",
+				"researcher": "Výskumník"
 			}
 		}
 	}

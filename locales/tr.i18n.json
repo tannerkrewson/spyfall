@@ -74,6 +74,11 @@
 		"gas station": "Benzin İstasyonu",
 		"harbor docks": "Liman",
 		"sightseeing bus": "Gezi Otobüsü",
+		"amusement park": "Lunapark",
+		"gaming convention": "Oyun Fuarı",
+		"ice hockey stadium": "Buz Hokeyi Stadı",
+		"night club": "Gece Kulübü",
+		"zoo": "Hayvanat Bahçesi",
 		"roles": {
 			"airplane": {
 				"first class passenger": "1. sınıf yolcu",
@@ -537,6 +542,63 @@
 				"tour guide": "Tur Rehberi",
 				"photographer": "Fotoğrafçı",
 				"lost person": "Kaybolmuş Kişi"
+			},
+			"amusement park": {
+				"ride operator": "Makine Operatörü",
+				"parent": "Ebeveyn",
+				"food vendor": "Yemek Satıcısı",
+				"cashier": "Biletçi",
+				"happy child": "Mutlu Çocuk",
+				"annoying child": "Sinir Bozucu Çocuk",
+				"teenager": "Ergen",
+				"janitor": "Temizlikçi",
+				"security guard": "Güvenlik"
+			},
+			"gaming convention": {
+				"blogger": "Blog Muhabiri",
+				"cosplayer": "Cosplayci",
+				"gamer": "Oyuncu",
+				"exhibitor": "Katılımcı",
+				"collector": "Koleksiyoncu",
+				"child": "Çocuk",
+				"security guard": "Koruma",
+				"geek": "İnek",
+				"shy person": "Utangaç",
+				"famous person": "Ünlü"
+			},
+			"ice hockey stadium": {
+				"hockey fan": "Hokey Fanı",
+				"medic": "Doktor",
+				"hockey player": "Hokey Oyuncusu",
+				"food vendor": "Yemek Satıcısı",
+				"security guard": "Güvenlik",
+				"goaltender": "Kaleci",
+				"coach": "Koç",
+				"referee": "Hakem",
+				"spectator": "İzleyici"
+			},
+			"night club": {
+				"regular": "Normal Kişi",
+				"bartender": "Barmen",
+				"security guard": "Koruma",
+				"dancer": "Dansör",
+				"pick-up artist": "Dostcanlısı",
+				"party girl": "Parti Kızı",
+				"model": "Manken",
+				"muscly guy": "Kaslı Adam",
+				"drunk person": "Sarhoş",
+				"shy person": "Utangaç Kişi"
+			},
+			"zoo": {
+				"zookeeper": "Hayvan Bakıcı",
+				"visitor": "Ziyaretçi",
+				"photographer": "Fotoğrafçı",
+				"child": "Çocuk",
+				"veterinarian": "Veteriner",
+				"tourist": "Turist",
+				"food vendor": "Yemek Satıcısı",
+				"cashier": "Biletçi",
+				"researcher": "Araştırmacı"
 			}
 		}
 	}

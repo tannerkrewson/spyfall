@@ -75,6 +75,11 @@
 		"gas station": "Stacha Benzynowa",
 		"harbor docks": "Port",
 		"sightseeing bus": "Autobus do zwiedzania",
+		"amusement park": "Park Rozrywki",
+		"gaming convention": "Konwent Gier",
+		"ice hockey stadium": "Stadion hokejowy",
+		"night club": "Klub nocny",
+		"zoo": "Zoo",
 		"roles": {
 			"airplane": {
 				"first class passenger": "Pasażer Pierwszej Klasy",
@@ -564,6 +569,63 @@
 				"flower seller": "Sprzedawca Kwiatów",
 				"grave digger": "Grabarz",
 				"gothic girl": "Gotka"
+			},
+			"amusement park": {
+				"ride operator": "Operator karuzeli",
+				"parent": "Rodzic",
+				"food vendor": "Sprzedawca jedzenia",
+				"cashier": "Kasjer",
+				"happy child": "Szczęśliwe dziecko",
+				"annoying child": "Wkurzające dziecko",
+				"teenager": "Nastolatek",
+				"janitor": "Woźny",
+				"security guard": "Ochroniarz"
+			},
+			"gaming convention": {
+				"blogger": "Blogger",
+				"cosplayer": "Cosplayer",
+				"gamer": "Gracz",
+				"exhibitor": "Wystawca",
+				"collector": "Kolekcjoner",
+				"child": "Dziecko",
+				"security guard": "Ochroniarz",
+				"geek": "Geek",
+				"shy person": "Nieśmiały",
+				"famous person": "Znana osobowość"
+			},
+			"ice hockey stadium": {
+				"hockey fan": "Fan hokeja",
+				"medic": "Sanitariusz",
+				"hockey player": "Zawodnik hokeja",
+				"food vendor": "Sprzedawca jedzenia",
+				"security guard": "Ochroniarz",
+				"goaltender": "Bramkarz",
+				"coach": "Trener",
+				"referee": "Sędzia",
+				"spectator": "Obserwator"
+			},
+			"night club": {
+				"regular": "Bywalec",
+				"bartender": "Barman",
+				"security guard": "Ochroniarz",
+				"dancer": "Tancerka",
+				"pick-up artist": "Podrywacz",
+				"party girl": "Imprezowiczka",
+				"model": "Modelka",
+				"muscly guy": "Kulturysta",
+				"drunk person": "Pijany",
+				"shy person": "Nieśmiały"
+			},
+			"zoo": {
+				"zookeeper": "Opiekun zwierząt",
+				"visitor": "Zwiedzający",
+				"photographer": "Fotograf",
+				"child": "Dziecko",
+				"veterinarian": "Weterynarz",
+				"tourist": "Turysta",
+				"food vendor": "Sprzedawca jedzenia",
+				"cashier": "Kasjer",
+				"researcher": "Badacz zwierząt"
 			}
 		}
 	}

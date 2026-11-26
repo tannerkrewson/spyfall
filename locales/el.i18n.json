@@ -74,6 +74,11 @@
 		"gas station": "Βενζινάδικο",
 		"harbor docks": "Εμπορικό Λιμάνι",
 		"sightseeing bus": "Τουριστικό Λεωφορίο",
+		"amusement park": "Λούνα Πάρκ",
+		"gaming convention": "Έκθεση Gaming",
+		"ice hockey stadium": "Παγοδρόμιο Χόκεϋ",
+		"night club": "Νυχτερινό Κλάμπ",
+		"zoo": "Ζωολογικός Κήπος",
 		"roles": {
 			"airplane": {
 				"first class passenger": "Επιβάτης Πρώτης Θέσης ",
@@ -537,6 +542,63 @@
 				"tour guide": "Ξεναγός",
 				"photographer": "Φωτογράφος",
 				"lost person": "Χαμένος Άνθρωπος"
+			},
+			"amusement park": {
+				"ride operator": "Χειριστής Παιχνιδιών",
+				"parent": "Γονέας",
+				"food vendor": "Υπεύθυνος Καντίνας",
+				"cashier": "Ταμίας",
+				"happy child": "Χαρούμενο Παιδί",
+				"annoying child": "Ενοχλητικό Παιδί",
+				"teenager": "Έφηβος",
+				"janitor": "Καθαριστής",
+				"security guard": "Φύλακας"
+			},
+			"gaming convention": {
+				"blogger": "Μπλόγκερ",
+				"cosplayer": "Cosplayer",
+				"gamer": "Γκέιμερ",
+				"exhibitor": "Εκθέτης",
+				"collector": "Συλλέκτης",
+				"child": "Παιδί",
+				"security guard": "Φύλακας",
+				"geek": "Geek",
+				"shy person": "Ντροπαλό Άτομο",
+				"famous person": "Γνωστό Άτομο"
+			},
+			"ice hockey stadium": {
+				"hockey fan": "Φίλαθλος",
+				"medic": "Γιατρός",
+				"hockey player": "Παίκτης",
+				"food vendor": "Υπεύθυνος Καντίνας",
+				"security guard": "Φύλακας",
+				"goaltender": "Τερματοφύλακας",
+				"coach": "Προπονητής",
+				"referee": "Διαιτητής",
+				"spectator": "Θεατής"
+			},
+			"night club": {
+				"regular": "Μόνιμος Πελάτης",
+				"bartender": "Μπάρμαν",
+				"security guard": "Φύλακας",
+				"dancer": "Χορευτής",
+				"pick-up artist": "Καμάκι",
+				"party girl": "Τρελό Κορίτσι",
+				"model": "Μοντέλο",
+				"muscly guy": "Μυώδης Τύπος",
+				"drunk person": "Πιωμένος",
+				"shy person": "Ντροπαλός"
+			},
+			"zoo": {
+				"zookeeper": "Υπεύθυνος Ζωολογικού Κήπου",
+				"visitor": "Επισκέπτης",
+				"photographer": "Φωτογράφος",
+				"child": "Παιδί",
+				"veterinarian": "Κτηνίατρος",
+				"tourist": "Τουρίστας",
+				"food vendor": "Υπεύθυνος Καντίνας",
+				"cashier": "Ταμίας",
+				"researcher": "Μελετητής"
 			}
 		}
 	}

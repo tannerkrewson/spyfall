@@ -74,6 +74,11 @@
 		"gas station": "Benzintank",
 		"harbor docks": "Havnefront",
 		"sightseeing bus": "Sightseeing Bus",
+		"amusement park": "Forlystelsespark",
+		"gaming convention": "Spil Konvention",
+		"ice hockey stadium": "Ishockey Stadion",
+		"night club": "Natklub",
+		"zoo": "Zoologisk Have",
 		"roles": {
 			"airplane": {
 				"first class passenger": "Passager på 1. Klasse",
@@ -537,6 +542,63 @@
 				"tour guide": "Tour Guide",
 				"photographer": "Fotograf",
 				"lost person": "Vildfaren Person"
+			},
+			"amusement park": {
+				"ride operator": "Forlystelsesoperatør",
+				"parent": "Forældre",
+				"food vendor": "Spisested",
+				"cashier": "Kasseassistent",
+				"happy child": "Glad Barn",
+				"annoying child": "Irriterende Barn",
+				"teenager": "Teeanger",
+				"janitor": "Pedel",
+				"security guard": "Sikkerhedsvagt"
+			},
+			"gaming convention": {
+				"blogger": "Blogger",
+				"cosplayer": "Cosplayer",
+				"gamer": "Gamer",
+				"exhibitor": "Udstiller",
+				"collector": "Samler",
+				"child": "Barn",
+				"security guard": "Sikkerhedsvagt",
+				"geek": "Nørd",
+				"shy person": "Genert Person",
+				"famous person": "Kendt"
+			},
+			"ice hockey stadium": {
+				"hockey fan": "Ishockey Fan",
+				"medic": "Medic",
+				"hockey player": "Ishockeyspiller",
+				"food vendor": "Spisested",
+				"security guard": "Sikkerhedsvagt",
+				"goaltender": "Målmand",
+				"coach": "Træner",
+				"referee": "Dommer",
+				"spectator": "Tilskuer"
+			},
+			"night club": {
+				"regular": "Stamkunde",
+				"bartender": "Bartender",
+				"security guard": "Sikkerhedsvagt",
+				"dancer": "Danser",
+				"pick-up artist": "Scorekarl",
+				"party girl": "Festpige",
+				"model": "Model",
+				"muscly guy": "Muskelbundt",
+				"drunk person": "Fuld Person",
+				"shy person": "Genert Person"
+			},
+			"zoo": {
+				"zookeeper": "Dyrepasser",
+				"visitor": "Besøgende",
+				"photographer": "Fotograf",
+				"child": "Barn",
+				"veterinarian": "Dyrelæge",
+				"tourist": "Turist",
+				"food vendor": "Spisested",
+				"cashier": "Kasseassistent",
+				"researcher": "Forsker"
 			}
 		}
 	}

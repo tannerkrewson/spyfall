@@ -74,6 +74,11 @@
 		"gas station": "Benzinkút",
 		"harbor docks": "Kikötő",
 		"sightseeing bus": "Városnéző busz",
+		"amusement park": "Vidámpark",
+		"gaming convention": "Játékkiállítás",
+		"ice hockey stadium": "Jéghoki stadion",
+		"night club": "Night Club",
+		"zoo": "Állatkert",
 		"roles": {
 			"airplane": {
 				"first class passenger": "Első Osztályon Utazó Utas",
@@ -537,6 +542,63 @@
 				"tour guide": "Idegenvezető",
 				"photographer": "Fotós",
 				"lost person": "Elveszett ember"
+			},
+			"amusement park": {
+				"ride operator": "Operátor",
+				"parent": "Szülő",
+				"food vendor": "Ételszállító",
+				"cashier": "Pénztáros",
+				"happy child": "Boldog gyerek",
+				"annoying child": "Idegesítő gyerek",
+				"teenager": "Tini",
+				"janitor": "Portás",
+				"security guard": "Bizonsági őr"
+			},
+			"gaming convention": {
+				"blogger": "Blogger",
+				"cosplayer": "Cosplayer",
+				"gamer": "Játékos",
+				"exhibitor": "Kiállító",
+				"collector": "Gyűjtő",
+				"child": "Gyerek",
+				"security guard": "Bizonsági őr",
+				"geek": "Kocka",
+				"shy person": "Félénk ember",
+				"famous person": "Híres ember"
+			},
+			"ice hockey stadium": {
+				"hockey fan": "Jéghoki fan",
+				"medic": "Orvos",
+				"hockey player": "Jégkorong játékos",
+				"food vendor": "Ételárus",
+				"security guard": "Bizonsági őr",
+				"goaltender": "Kapus",
+				"coach": "Edző",
+				"referee": "Bíró",
+				"spectator": "Néző"
+			},
+			"night club": {
+				"regular": "Törzsvendég",
+				"bartender": "Csapos",
+				"security guard": "Bizonsági őr",
+				"dancer": "Táncos",
+				"pick-up artist": "Nőcsábász",
+				"party girl": "Partizó lány",
+				"model": "Modell",
+				"muscly guy": "Izmos pasi",
+				"drunk person": "Részeg ember",
+				"shy person": "Félénk ember"
+			},
+			"zoo": {
+				"zookeeper": "Gondozó",
+				"visitor": "Látogató",
+				"photographer": "Fotós",
+				"child": "Gyerek",
+				"veterinarian": "Állatorvos",
+				"tourist": "Turista",
+				"food vendor": "Ételárus",
+				"cashier": "Pénztáros",
+				"researcher": "Kutató"
 			}
 		}
 	}

@@ -74,6 +74,11 @@
 		"gas station": "주유소",
 		"harbor docks": "항구",
 		"sightseeing bus": "관광버스",
+		"amusement park": "놀이공원",
+		"gaming convention": "게임쇼",
+		"ice hockey stadium": "아이스 하키 경기장",
+		"night club": "나이트 클럽",
+		"zoo": "동물원",
 		"roles": {
 			"airplane": {
 				"first class passenger": "1등칸의 승객",
@@ -537,6 +542,63 @@
 				"tour guide": "여행 가이드",
 				"photographer": "사진사",
 				"lost person": "길잃은 사람"
+			},
+			"amusement park": {
+				"ride operator": "놀이기구 안전요원",
+				"parent": "부모",
+				"food vendor": "음식 노점상",
+				"cashier": "계산대 직원",
+				"happy child": "행복한 아이",
+				"annoying child": "화난 아이",
+				"teenager": "십대 소년",
+				"janitor": "청소부",
+				"security guard": "경비원"
+			},
+			"gaming convention": {
+				"blogger": "블로거",
+				"cosplayer": "코스어 (코스튬 플레이 하는 사람)",
+				"gamer": "게이머",
+				"exhibitor": "관람객",
+				"collector": "수집가",
+				"child": "어린이",
+				"security guard": "경비원",
+				"geek": "괴짜",
+				"shy person": "부끄럼쟁이",
+				"famous person": "유명인"
+			},
+			"ice hockey stadium": {
+				"hockey fan": "하키 팬",
+				"medic": "응급치료사",
+				"hockey player": "하키 선수",
+				"food vendor": "음식 노점상",
+				"security guard": "경비원",
+				"goaltender": "골키퍼",
+				"coach": "감독",
+				"referee": "심판",
+				"spectator": "관중"
+			},
+			"night club": {
+				"regular": "단골 손님",
+				"bartender": "바텐더",
+				"security guard": "경비원",
+				"dancer": "댄서",
+				"pick-up artist": "픽업 아티스트",
+				"party girl": "파티 걸",
+				"model": "모델",
+				"muscly guy": "얼짱남",
+				"drunk person": "주정뱅이",
+				"shy person": "부끄럼쟁이"
+			},
+			"zoo": {
+				"zookeeper": "사육사",
+				"visitor": "관광객",
+				"photographer": "사진사",
+				"child": "어린이",
+				"veterinarian": "수의사",
+				"tourist": "관광객",
+				"food vendor": "음식 노점상",
+				"cashier": "계산대 직원",
+				"researcher": "연구원"
 			}
 		}
 	}

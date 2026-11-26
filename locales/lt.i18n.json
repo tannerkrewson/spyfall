@@ -74,6 +74,11 @@
 		"gas station": "Degalinė",
 		"harbor docks": "Uosto prieplauka",
 		"sightseeing bus": "Ekskursinis autobusas",
+		"amusement park": "Atrakcionų parkas",
+		"gaming convention": "Žaidimų suvažiavimas",
+		"ice hockey stadium": "Ledo ritulio stadionas",
+		"night club": "Naktinis klubas",
+		"zoo": "Zoologijos sodas",
 		"roles": {
 			"airplane": {
 				"first class passenger": "Pirmos klasės keleivis",
@@ -537,6 +542,63 @@
 				"tour guide": "Gidas",
 				"photographer": "Fotografas",
 				"lost person": "Pasiklydęs žmogus"
+			},
+			"amusement park": {
+				"ride operator": "Karuselių operatorius",
+				"parent": "Tėvas",
+				"food vendor": "Maisto pardavėjas",
+				"cashier": "Kasininkas",
+				"happy child": "Laimingas vaikas",
+				"annoying child": "Įkyrus vaikas",
+				"teenager": "Paauglys",
+				"janitor": "Valytojas",
+				"security guard": "Apsauginis"
+			},
+			"gaming convention": {
+				"blogger": "Tinklaraštininkas",
+				"cosplayer": "Persirenginėtojas",
+				"gamer": "Žaidimų žaidėjas",
+				"exhibitor": "Dalybis",
+				"collector": "Kolekcionierius",
+				"child": "Vaikas",
+				"security guard": "Apsauginis",
+				"geek": "Moksliukas",
+				"shy person": "Drovuolis",
+				"famous person": "Įžymybė"
+			},
+			"ice hockey stadium": {
+				"hockey fan": "Ledo ritulio fanas",
+				"medic": "Medikas",
+				"hockey player": "Ledo ritulininkas",
+				"food vendor": "Maisto pardavėjas",
+				"security guard": "Apsauginis",
+				"goaltender": "Vartininkas",
+				"coach": "Treneris",
+				"referee": "Teisėjas",
+				"spectator": "Žiūrovas"
+			},
+			"night club": {
+				"regular": "Dažnas lankytojas",
+				"bartender": "Barista",
+				"security guard": "Apsauginis",
+				"dancer": "Šokėjas",
+				"pick-up artist": "Flirto meistras",
+				"party girl": "Vakarėlių mergaitė",
+				"model": "Modelis",
+				"muscly guy": "Raumeningas vyrukas",
+				"drunk person": "Girtuoklis",
+				"shy person": "Drovuolis"
+			},
+			"zoo": {
+				"zookeeper": "Zoologijos sodo prižiūrėtojas",
+				"visitor": "Lankytojas",
+				"photographer": "Fotografas",
+				"child": "Vaikas",
+				"veterinarian": "Veterinaras",
+				"tourist": "Turistas",
+				"food vendor": "Maisto prekiautojas",
+				"cashier": "Kasininkas",
+				"researcher": "Tyrėjas"
 			}
 		}
 	}

@@ -74,6 +74,11 @@
 		"gas station": "Huoltoasema",
 		"harbor docks": "Satama-altaat",
 		"sightseeing bus": "Kiertoajelubussi",
+		"amusement park": "Huvipuisto",
+		"gaming convention": "Pelimessut",
+		"ice hockey stadium": "Jääkiekkostadioni",
+		"night club": "Yökerho",
+		"zoo": "Eläintarha",
 		"roles": {
 			"airplane": {
 				"first class passenger": "Ykkösluokan matkustaja",
@@ -537,6 +542,63 @@
 				"tour guide": "Opas",
 				"photographer": "Valokuvaaja",
 				"lost person": "Eksynyt henkilö"
+			},
+			"amusement park": {
+				"ride operator": "Laitteenkäyttäjä",
+				"parent": "Vanhempi",
+				"food vendor": "Ruoanmyyjä",
+				"cashier": "Kassavirkailija",
+				"happy child": "Iloinen lapsi",
+				"annoying child": "Ärsyttävä lapsi",
+				"teenager": "Teini-ikäinen",
+				"janitor": "Siivooja",
+				"security guard": "Vartija"
+			},
+			"gaming convention": {
+				"blogger": "Bloggari",
+				"cosplayer": "Cosplayaaja",
+				"gamer": "Pelaaja",
+				"exhibitor": "Näytteilleasettaja",
+				"collector": "Keräilijä",
+				"child": "Lapsi",
+				"security guard": "Vartija",
+				"geek": "Nörtti",
+				"shy person": "Ujo henkilö",
+				"famous person": "Julkkis"
+			},
+			"ice hockey stadium": {
+				"hockey fan": "Jääkiekkofani",
+				"medic": "Lääkintämies",
+				"hockey player": "Jääkiekonpelaaja",
+				"food vendor": "Ruoanmyyjä",
+				"security guard": "Vartija",
+				"goaltender": "Maalivahti",
+				"coach": "Valmentaja",
+				"referee": "Tuomari",
+				"spectator": "Katsoja"
+			},
+			"night club": {
+				"regular": "Kanta-asiakas",
+				"bartender": "Baarimikko",
+				"security guard": "Vartija",
+				"dancer": "Tanssija",
+				"pick-up artist": "Pelimies",
+				"party girl": "Juhliva tyttö",
+				"model": "Malli",
+				"muscly guy": "Lihaskimppu",
+				"drunk person": "Juopunut henkilö",
+				"shy person": "Ujo henkilö"
+			},
+			"zoo": {
+				"zookeeper": "Eläintenhoitaja",
+				"visitor": "Kävijä",
+				"photographer": "Valokuvaaja",
+				"child": "Lapsi",
+				"veterinarian": "Eläinlääkäri",
+				"tourist": "Turisti",
+				"food vendor": "Ruoanmyyjä",
+				"cashier": "Kassavirkailija",
+				"researcher": "Tutkija"
 			}
 		}
 	}

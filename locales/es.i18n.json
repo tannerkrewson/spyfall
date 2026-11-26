@@ -75,6 +75,11 @@
 		"gas station": "Gasolinera",
 		"harbor docks": "Muelle del Puerto",
 		"sightseeing bus": "Autobús de Turismo",
+		"amusement park": "Parque de atracciones",
+		"gaming convention": "Convención de videojuegos",
+		"ice hockey stadium": "Estadio de hockey",
+		"night club": "Club nocturno",
+		"zoo": "Zoológico",
 		"roles": {
 			"airplane": {
 				"first class passenger": "Pasajero/a de Primera Clase",
@@ -562,6 +567,63 @@
 				"flower seller": "Vendedor de flores",
 				"grave digger": "Sepulturero",
 				"gothic girl": "Niña gótica"
+			},
+			"amusement park": {
+				"ride operator": "Operario de atracciones",
+				"parent": "Padre/Madre",
+				"food vendor": "Vendedor de comida",
+				"cashier": "Cajero",
+				"happy child": "Niño feliz",
+				"annoying child": "Niño molesto",
+				"teenager": "Adolescente",
+				"janitor": "Conserje",
+				"security guard": "Guardia de Seguridad"
+			},
+			"gaming convention": {
+				"blogger": "Blogger",
+				"cosplayer": "Cosplayer",
+				"gamer": "Gamer",
+				"exhibitor": "Expositor",
+				"collector": "Coleccionista",
+				"child": "Niño",
+				"security guard": "Guardia de Seguridad",
+				"geek": "Friki",
+				"shy person": "Persona tímida",
+				"famous person": "Persona famosa"
+			},
+			"ice hockey stadium": {
+				"hockey fan": "Aficionado de hockey",
+				"medic": "Médico",
+				"hockey player": "Jugador de hockey",
+				"food vendor": "Vendedor de comida",
+				"security guard": "Guardia de Seguridad",
+				"goaltender": "Portero",
+				"coach": "Entrenador",
+				"referee": "Árbitro",
+				"spectator": "Espectador"
+			},
+			"night club": {
+				"regular": "Cliente frecuente",
+				"bartender": "Coctelero",
+				"security guard": "Guardia de Seguridad",
+				"dancer": "Bailarín",
+				"pick-up artist": "Artista del ligue",
+				"party girl": "Party Girl",
+				"model": "Modelo",
+				"muscly guy": "Hombre musculoso",
+				"drunk person": "Persona borracha",
+				"shy person": "Persona tímida"
+			},
+			"zoo": {
+				"zookeeper": "Guardián del zoológico",
+				"visitor": "Visitante",
+				"photographer": "Fotógrafo",
+				"child": "Niño",
+				"veterinarian": "Veterinario",
+				"tourist": "Turista",
+				"food vendor": "Vendedor de comida",
+				"cashier": "Cajero",
+				"researcher": "Investigador"
 			}
 		}
 	}

@@ -74,6 +74,11 @@
 		"gas station": "ガソリンスタンド",
 		"harbor docks": "港",
 		"sightseeing bus": "観光バス",
+		"amusement park": "遊園地",
+		"gaming convention": "ゲーム大会",
+		"ice hockey stadium": "アイスホッケーのスタジアム",
+		"night club": "ナイトクラブ",
+		"zoo": "動物園",
 		"roles": {
 			"airplane": {
 				"first class passenger": "ファーストクラス乗客",
@@ -537,6 +542,63 @@
 				"tour guide": "ツアーガイド",
 				"photographer": "写真家",
 				"lost person": "迷った人"
+			},
+			"amusement park": {
+				"ride operator": "整備士",
+				"parent": "親",
+				"food vendor": "屋台の売り子",
+				"cashier": "レジ",
+				"happy child": "うれしい子供",
+				"annoying child": "うるさい子供",
+				"teenager": "ティーンエージャー",
+				"janitor": "用務員",
+				"security guard": "警備員"
+			},
+			"gaming convention": {
+				"blogger": "ブロガー",
+				"cosplayer": "コスプレイヤー",
+				"gamer": "ゲーマー",
+				"exhibitor": "出展者",
+				"collector": "コレクター",
+				"child": "子供",
+				"security guard": "警備員",
+				"geek": "ゲームオタク",
+				"shy person": "恥ずかしがり屋",
+				"famous person": "有名人"
+			},
+			"ice hockey stadium": {
+				"hockey fan": "アイスホッケーファン",
+				"medic": "看護兵",
+				"hockey player": "ホッケーの選手",
+				"food vendor": "売店の売り子",
+				"security guard": "警備員",
+				"goaltender": "ゴールキーパー",
+				"coach": "コーチ",
+				"referee": "審判",
+				"spectator": "観客"
+			},
+			"night club": {
+				"regular": "常連客",
+				"bartender": "バーテンダー",
+				"security guard": "警備員",
+				"dancer": "ダンサー",
+				"pick-up artist": "ナンパ師",
+				"party girl": "パーティ好きの女性",
+				"model": "モデル",
+				"muscly guy": "筋肉質な男性",
+				"drunk person": "酔っ払い",
+				"shy person": "恥ずかしがり屋"
+			},
+			"zoo": {
+				"zookeeper": "飼育員",
+				"visitor": "客",
+				"photographer": "写真家",
+				"child": "子供",
+				"veterinarian": "獣医",
+				"tourist": "観光客",
+				"food vendor": "売店の売り子",
+				"cashier": "レジ",
+				"researcher": "研究者"
 			}
 		}
 	}

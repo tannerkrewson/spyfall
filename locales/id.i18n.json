@@ -74,6 +74,11 @@
 		"gas station": "Pom Bensin",
 		"harbor docks": "Pelabuhan",
 		"sightseeing bus": "Bus Wisata",
+		"amusement park": "Taman Hiburan",
+		"gaming convention": "Konvensi Pameran Game",
+		"ice hockey stadium": "Stadium Hoki Es",
+		"night club": "Klub Malam",
+		"zoo": "Kebun Binatang",
 		"roles": {
 			"airplane": {
 				"first class passenger": "Penumpang kelas 1",
@@ -537,6 +542,63 @@
 				"tour guide": "Pemandu wisata",
 				"photographer": "Fotografer",
 				"lost person": "Orang yang tersesat"
+			},
+			"amusement park": {
+				"ride operator": "Operator Wahana",
+				"parent": "Orang Tua",
+				"food vendor": "Penjual Makanan",
+				"cashier": "Kasir",
+				"happy child": "Bocah Bahagia",
+				"annoying child": "Bocah Menjengkelkan",
+				"teenager": "Remaja",
+				"janitor": "Pesuruh / Tukang Bersih-Bersih",
+				"security guard": "Sekuriti"
+			},
+			"gaming convention": {
+				"blogger": "Blogger",
+				"cosplayer": "Cosplayer",
+				"gamer": "Gamer",
+				"exhibitor": "Orang yang Memamerkan",
+				"collector": "Kolektor",
+				"child": "Anak Kecil",
+				"security guard": "Sekuriti",
+				"geek": "Kutu Buku",
+				"shy person": "Orang Pemalu",
+				"famous person": "Orang Terkenal"
+			},
+			"ice hockey stadium": {
+				"hockey fan": "Fans Permainan Hoki",
+				"medic": "Medis",
+				"hockey player": "Pemain Hoki",
+				"food vendor": "Penjual Makanan",
+				"security guard": "Sekuriti",
+				"goaltender": "Penjaga Gawang Permainan Hoki",
+				"coach": "Pelatih",
+				"referee": "Wasit",
+				"spectator": "Penonton"
+			},
+			"night club": {
+				"regular": "Langganan",
+				"bartender": "Bartender",
+				"security guard": "Sekuriti",
+				"dancer": "Penari",
+				"pick-up artist": "Penjemput Artis",
+				"party girl": "Gadis Sedang Pesta",
+				"model": "Model",
+				"muscly guy": "Lelaki Kekar",
+				"drunk person": "Orang Mabuk",
+				"shy person": "Orang Pemalu"
+			},
+			"zoo": {
+				"zookeeper": "Penjaga Kebun Binatang",
+				"visitor": "Pengunjung",
+				"photographer": "Fotografer",
+				"child": "Anak Kecil",
+				"veterinarian": "Dokter Hewan",
+				"tourist": "Turis",
+				"food vendor": "Penjual Makanan",
+				"cashier": "Kasir",
+				"researcher": "Peneliti"
 			}
 		}
 	}

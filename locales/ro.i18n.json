@@ -74,6 +74,11 @@
 		"gas station": "Benzinărie",
 		"harbor docks": "Docuri portuare",
 		"sightseeing bus": "Autobuz de vizitat obiective turistice",
+		"amusement park": "Parc de distracții",
+		"gaming convention": "Convenție de gaming",
+		"ice hockey stadium": "Stadion de hochei pea gheață",
+		"night club": "Club de noapte",
+		"zoo": "Grădină zoologică",
 		"roles": {
 			"airplane": {
 				"first class passenger": "Pasager la clasa întâi",
@@ -537,6 +542,63 @@
 				"tour guide": "Ghid turistic",
 				"photographer": "Fotograf",
 				"lost person": "Persoană pierdută"
+			},
+			"amusement park": {
+				"ride operator": "Operator curse mecanice",
+				"parent": "Părinte",
+				"food vendor": "Vânzător de mâncare",
+				"cashier": "Casier",
+				"happy child": "Copil fericit",
+				"annoying child": "Copil enervant",
+				"teenager": "Adolescent",
+				"janitor": "Omul responsabil cu curățenia",
+				"security guard": "Agent de pază"
+			},
+			"gaming convention": {
+				"blogger": "Bloger",
+				"cosplayer": "Cosplayer",
+				"gamer": "Gamer",
+				"exhibitor": "Expozant",
+				"collector": "Colecționar",
+				"child": "Copil",
+				"security guard": "Agent de pază",
+				"geek": "Tocilar",
+				"shy person": "Timid",
+				"famous person": "Persoană faimoasă"
+			},
+			"ice hockey stadium": {
+				"hockey fan": "Fan hochei",
+				"medic": "Doctor",
+				"hockey player": "Jucător de hochei",
+				"food vendor": "Vânzător de mâncare",
+				"security guard": "Agent de pază",
+				"goaltender": "Portar",
+				"coach": "Antrenor",
+				"referee": "Arbitru",
+				"spectator": "Spectator"
+			},
+			"night club": {
+				"regular": "Obișnuitul",
+				"bartender": "Barman",
+				"security guard": "Agent de pază",
+				"dancer": "Dansator",
+				"pick-up artist": "Cel care iese la agățat",
+				"party girl": "Petrecăreața",
+				"model": "Model",
+				"muscly guy": "Musculosul",
+				"drunk person": "Bețivan",
+				"shy person": "Timid"
+			},
+			"zoo": {
+				"zookeeper": "Îngrijitor la grădina zoologică",
+				"visitor": "Vizitator",
+				"photographer": "Fotograf",
+				"child": "Copil",
+				"veterinarian": "Veterinar",
+				"tourist": "Turist",
+				"food vendor": "Vânzător de mâncare",
+				"cashier": "Casier",
+				"researcher": "Cercetător"
 			}
 		}
 	}

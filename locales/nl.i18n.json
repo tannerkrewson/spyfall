@@ -74,6 +74,11 @@
 		"gas station": "Benzinestation",
 		"harbor docks": "Haven",
 		"sightseeing bus": "Tourbus",
+		"amusement park": "Pretpark",
+		"gaming convention": "Game beurs",
+		"ice hockey stadium": "IJshockeystadion",
+		"night club": "Nachtclub",
+		"zoo": "Dierentuin",
 		"roles": {
 			"airplane": {
 				"first class passenger": "Passagier in eerste klasse",
@@ -537,6 +542,63 @@
 				"tour guide": "Gids",
 				"photographer": "Fotograaf",
 				"lost person": "Verdwaald persoon"
+			},
+			"amusement park": {
+				"ride operator": "Attractieoperator",
+				"parent": "Ouder",
+				"food vendor": "Voedselverkoper",
+				"cashier": "Kassier",
+				"happy child": "Gelukkig Kind",
+				"annoying child": "Vervelend Kind",
+				"teenager": "Tiener",
+				"janitor": "Conciërge",
+				"security guard": "Beveiligingsagent"
+			},
+			"gaming convention": {
+				"blogger": "Blogger",
+				"cosplayer": "Cosplayer",
+				"gamer": "Gamer",
+				"exhibitor": "Kraameigenaar",
+				"collector": "Verzamelaar",
+				"child": "Kind",
+				"security guard": "Beveiliger",
+				"geek": "Nerd",
+				"shy person": "Verlegen persoon",
+				"famous person": "Benkend persoon"
+			},
+			"ice hockey stadium": {
+				"hockey fan": "Hockey fan",
+				"medic": "Arts",
+				"hockey player": "Hockey speler",
+				"food vendor": "Voedsel verkoper",
+				"security guard": "Beveiliging",
+				"goaltender": "Doelman",
+				"coach": "Coach",
+				"referee": "Scheidsrechter",
+				"spectator": "Toeschouwer"
+			},
+			"night club": {
+				"regular": "Vaste klant",
+				"bartender": "Barman",
+				"security guard": "Beveiliging",
+				"dancer": "Danser",
+				"pick-up artist": "Charmeur",
+				"party girl": "Feestende meid",
+				"model": "Model",
+				"muscly guy": "Gespierde man",
+				"drunk person": "Dronkenlap",
+				"shy person": "Verlegen persoon"
+			},
+			"zoo": {
+				"zookeeper": "Dierenverzorger",
+				"visitor": "Bezoeker",
+				"photographer": "Fotograaf",
+				"child": "Kind",
+				"veterinarian": "Dierenarts",
+				"tourist": "Toerist",
+				"food vendor": "Voedsel verkoper",
+				"cashier": "Kassa medewerker",
+				"researcher": "Onderzoeker"
 			}
 		}
 	}

@@ -75,6 +75,11 @@
 		"gas station": "محطة وقود",
 		"harbor docks": "أرصفة ميناء",
 		"sightseeing bus": "حافلة سياحية",
+		"amusement park": "منتزه",
+		"gaming convention": "مؤتمر للألعاب",
+		"ice hockey stadium": "ملعب الهوكي",
+		"night club": "نادي ليلي",
+		"zoo": "حديقة حيوانات",
 		"roles": {
 			"airplane": {
 				"first class passenger": "راكب من الدرجة الأولى",
@@ -564,6 +569,63 @@
 				"flower seller": "بائع ورود",
 				"grave digger": "حفار قبور",
 				"gothic girl": "فتاة مكتئبة"
+			},
+			"amusement park": {
+				"ride operator": "مشغل الآلات",
+				"parent": "والد",
+				"food vendor": "بائع طعام",
+				"cashier": "موظف الكاش",
+				"happy child": "طفل سعيد",
+				"annoying child": "طفل مزعج",
+				"teenager": "مراهق",
+				"janitor": "عامل نظافة",
+				"security guard": "حارس"
+			},
+			"gaming convention": {
+				"blogger": "صاحب مدونة",
+				"cosplayer": "شخص يرتدي زياً",
+				"gamer": "لاعب",
+				"exhibitor": "صاحب معرض",
+				"collector": "شخص يجمع الألعاب",
+				"child": "طفل",
+				"security guard": "حارس أمن",
+				"geek": "شخص مهووس",
+				"shy person": "شخص خجول",
+				"famous person": "شخص مشهور"
+			},
+			"ice hockey stadium": {
+				"hockey fan": "مشجع",
+				"medic": "مسعف",
+				"hockey player": "لاعب",
+				"food vendor": "بائع طعام",
+				"security guard": "حارس",
+				"goaltender": "حارس مرمى",
+				"coach": "مدرب",
+				"referee": "حكم",
+				"spectator": "مشاهد"
+			},
+			"night club": {
+				"regular": "زبون",
+				"bartender": "عامل في البار",
+				"security guard": "حارس أمن",
+				"dancer": "راقص",
+				"pick-up artist": "كازانوفا",
+				"party girl": "بنت فايعة",
+				"model": "عارضة أزياء",
+				"muscly guy": "أبو عضلات",
+				"drunk person": "ثمل",
+				"shy person": "شخص خجول"
+			},
+			"zoo": {
+				"zookeeper": "عامل",
+				"visitor": "زائر",
+				"photographer": "المصور",
+				"child": "طفل",
+				"veterinarian": "طبيب بيطري",
+				"tourist": "سائح",
+				"food vendor": "بائع طعام",
+				"cashier": "موظف الكاش",
+				"researcher": "باحث"
 			}
 		}
 	}

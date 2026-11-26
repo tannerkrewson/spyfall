@@ -306,6 +306,78 @@
 				"locations.roles.sightseeing bus.photographer",
 				"locations.roles.sightseeing bus.lost person"
 			]
+		},
+		{
+			"name": "locations.amusement park",
+			"roles": [
+				"locations.roles.amusement park.ride operator",
+				"locations.roles.amusement park.parent",
+				"locations.roles.amusement park.food vendor",
+				"locations.roles.amusement park.cashier",
+				"locations.roles.amusement park.happy child",
+				"locations.roles.amusement park.annoying child",
+				"locations.roles.amusement park.teenager",
+				"locations.roles.amusement park.janitor",
+				"locations.roles.amusement park.security guard"
+			]
+		},
+		{
+			"name": "locations.gaming convention",
+			"roles": [
+				"locations.roles.gaming convention.blogger",
+				"locations.roles.gaming convention.cosplayer",
+				"locations.roles.gaming convention.gamer",
+				"locations.roles.gaming convention.exhibitor",
+				"locations.roles.gaming convention.collector",
+				"locations.roles.gaming convention.child",
+				"locations.roles.gaming convention.security guard",
+				"locations.roles.gaming convention.geek",
+				"locations.roles.gaming convention.shy person",
+				"locations.roles.gaming convention.famous person"
+			]
+		},
+		{
+			"name": "locations.ice hockey stadium",
+			"roles": [
+				"locations.roles.ice hockey stadium.hockey fan",
+				"locations.roles.ice hockey stadium.medic",
+				"locations.roles.ice hockey stadium.hockey player",
+				"locations.roles.ice hockey stadium.food vendor",
+				"locations.roles.ice hockey stadium.security guard",
+				"locations.roles.ice hockey stadium.goaltender",
+				"locations.roles.ice hockey stadium.coach",
+				"locations.roles.ice hockey stadium.referee",
+				"locations.roles.ice hockey stadium.spectator"
+			]
+		},
+		{
+			"name": "locations.night club",
+			"roles": [
+				"locations.roles.night club.regular",
+				"locations.roles.night club.bartender",
+				"locations.roles.night club.security guard",
+				"locations.roles.night club.dancer",
+				"locations.roles.night club.pick-up artist",
+				"locations.roles.night club.party girl",
+				"locations.roles.night club.model",
+				"locations.roles.night club.muscly guy",
+				"locations.roles.night club.drunk person",
+				"locations.roles.night club.shy person"
+			]
+		},
+		{
+			"name": "locations.zoo",
+			"roles": [
+				"locations.roles.zoo.zookeeper",
+				"locations.roles.zoo.visitor",
+				"locations.roles.zoo.photographer",
+				"locations.roles.zoo.child",
+				"locations.roles.zoo.veterinarian",
+				"locations.roles.zoo.tourist",
+				"locations.roles.zoo.food vendor",
+				"locations.roles.zoo.cashier",
+				"locations.roles.zoo.researcher"
+			]
 		}
 	]
 }

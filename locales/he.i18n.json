@@ -74,6 +74,11 @@
 		"gas station": "תחנת דלק",
 		"harbor docks": "רציף ימי",
 		"sightseeing bus": "אוטובוס סיורי",
+		"amusement park": "פארק שעשועים",
+		"gaming convention": "כנס גיימינג",
+		"ice hockey stadium": "אצטדיון הוקי קרח",
+		"night club": "מועדון לילה",
+		"zoo": "חוות חיות",
 		"roles": {
 			"airplane": {
 				"first class passenger": "נוסע במחלקה ראשונה",
@@ -537,6 +542,63 @@
 				"tour guide": "מדריך טיולים",
 				"photographer": "צלם/ת",
 				"lost person": "אדם אבוד"
+			},
+			"amusement park": {
+				"ride operator": "מתפעל/ת מתקנים",
+				"parent": "הורה",
+				"food vendor": "מוכר/ת אוכל",
+				"cashier": "קופאי/ת",
+				"happy child": "ילד/ה שמח/ה",
+				"annoying child": "ילד/ה מעצבן/ת",
+				"teenager": "נער/ה",
+				"janitor": "מנקה",
+				"security guard": "מאבטח/ת"
+			},
+			"gaming convention": {
+				"blogger": "בלוגר",
+				"cosplayer": "קוספלייר/ית",
+				"gamer": "גיימר",
+				"exhibitor": "מציג",
+				"collector": "אַסְפָן",
+				"child": "ילד",
+				"security guard": "מאבטח/ת",
+				"geek": "גיק",
+				"shy person": "אדם ביישן",
+				"famous person": "אדם מפורסם"
+			},
+			"ice hockey stadium": {
+				"hockey fan": "מעריץ הוקי",
+				"medic": "חובש/ת",
+				"hockey player": "שחקן הוקי",
+				"food vendor": "מוכר/ת אוכל",
+				"security guard": "מאבטח/ת",
+				"goaltender": "שוער",
+				"coach": "מאמן",
+				"referee": "שופט",
+				"spectator": "צופה"
+			},
+			"night club": {
+				"regular": "קבוע/ה",
+				"bartender": "ברמן/נית",
+				"security guard": "מאבטח/ת",
+				"dancer": "רקדן/ית",
+				"pick-up artist": "אמן פיתוי",
+				"party girl": "נערת מסיבות",
+				"model": "דוגמן/ית",
+				"muscly guy": "שרירן",
+				"drunk person": "אדם שיכור",
+				"shy person": "אדם ביישן"
+			},
+			"zoo": {
+				"zookeeper": "מטפל בגן החיות",
+				"visitor": "מבקר/ת",
+				"photographer": "צלם/ת",
+				"child": "ילד/ה",
+				"veterinarian": "וטרינר/ית",
+				"tourist": "תייר/ת",
+				"food vendor": "מוכר/ת אוכל",
+				"cashier": "קופאי/ת",
+				"researcher": "חוֹקֵר"
 			}
 		}
 	}

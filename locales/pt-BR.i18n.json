@@ -74,6 +74,11 @@
 		"gas station": "Posto de Gasolina",
 		"harbor docks": "Porto Naval (Docas)",
 		"sightseeing bus": "Ônibus Turístico",
+		"amusement park": "Parque de Diversões",
+		"gaming convention": "Convenção de Jogos",
+		"ice hockey stadium": "Patinação no Gelo",
+		"night club": "Balada",
+		"zoo": "Zoológico",
 		"roles": {
 			"airplane": {
 				"first class passenger": "Passageiro de Primeira Classe",
@@ -537,6 +542,63 @@
 				"tour guide": "Guia Turístico",
 				"photographer": "Fotógrafo",
 				"lost person": "Pessoa Perdida"
+			},
+			"amusement park": {
+				"ride operator": "Operador de Brinquedo",
+				"parent": "Pai de Família",
+				"food vendor": "Vendedor de Comida",
+				"cashier": "Caixa",
+				"happy child": "Criança Feliz",
+				"annoying child": "Criança Birrenta",
+				"teenager": "Adolescente",
+				"janitor": "Zelador",
+				"security guard": "Segurança"
+			},
+			"gaming convention": {
+				"blogger": "Blogger",
+				"cosplayer": "Cosplayer",
+				"gamer": "Jogador",
+				"exhibitor": "Expositor",
+				"collector": "Colecionador",
+				"child": "Criança",
+				"security guard": "Segurança",
+				"geek": "Geek",
+				"shy person": "Tímido",
+				"famous person": "Celebridade"
+			},
+			"ice hockey stadium": {
+				"hockey fan": "Fã de Hockey",
+				"medic": "Médico",
+				"hockey player": "Jogador",
+				"food vendor": "Vendedor de Comida",
+				"security guard": "Segurança",
+				"goaltender": "Goleiro",
+				"coach": "Técnico",
+				"referee": "Juiz",
+				"spectator": "Espectador"
+			},
+			"night club": {
+				"regular": "Cliente",
+				"bartender": "Bartender",
+				"security guard": "Segurança",
+				"dancer": "Dançarina",
+				"pick-up artist": "DJ",
+				"party girl": "Party Girl",
+				"model": "Modelo",
+				"muscly guy": "Bombadinho",
+				"drunk person": "Bêbado",
+				"shy person": "Tímido"
+			},
+			"zoo": {
+				"zookeeper": "Tratador de Animais",
+				"visitor": "Visitante",
+				"photographer": "Fotógrafo",
+				"child": "Criança",
+				"veterinarian": "Veterinário",
+				"tourist": "Turista",
+				"food vendor": "Vendedor de Comida",
+				"cashier": "Caixa",
+				"researcher": "Pesquisador"
 			}
 		}
 	}

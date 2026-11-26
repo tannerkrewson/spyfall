@@ -75,6 +75,11 @@
 		"gas station": "Tankstelle",
 		"harbor docks": "Hafendocks",
 		"sightseeing bus": "Sightseeing-Bus",
+		"amusement park": "Freizeitpark",
+		"gaming convention": "Spielemesse",
+		"ice hockey stadium": "Eishockeystadion",
+		"night club": "Nachtclub",
+		"zoo": "Zoo",
 		"roles": {
 			"airplane": {
 				"first class passenger": "Passagier in der 1. Klasse",
@@ -564,6 +569,63 @@
 				"flower seller": "Blumenverkäufer",
 				"grave digger": "Grabgräber",
 				"gothic girl": "Gotisches Mädchen"
+			},
+			"amusement park": {
+				"ride operator": "Bedienpersonal für Fahrgeschäfte",
+				"parent": "Elternteil",
+				"food vendor": "Essensverkäufer",
+				"cashier": "Kassierer",
+				"happy child": "Glückliches Kind",
+				"annoying child": "Lästiges Kind",
+				"teenager": "Jugendlicher",
+				"janitor": "Hausmeister",
+				"security guard": "Sicherheitsbeamter"
+			},
+			"gaming convention": {
+				"blogger": "Blogger",
+				"cosplayer": "Cosplayer",
+				"gamer": "Gamer",
+				"exhibitor": "Aussteller",
+				"collector": "Sammler",
+				"child": "Kind",
+				"security guard": "Sicherheitsbeamter",
+				"geek": "Computer-Freak",
+				"shy person": "Schüchterne Person",
+				"famous person": "Berühmte Person"
+			},
+			"ice hockey stadium": {
+				"hockey fan": "Hockey Fan",
+				"medic": "Arzt",
+				"hockey player": "Hockeyspieler",
+				"food vendor": "Essensverkäufer",
+				"security guard": "Sicherheitsbeamter",
+				"goaltender": "Torwart",
+				"coach": "Trainer",
+				"referee": "Schiedsrichter",
+				"spectator": "Zuschauer"
+			},
+			"night club": {
+				"regular": "Stammgast",
+				"bartender": "Barkeeper",
+				"security guard": "Sicherheitsbeamter",
+				"dancer": "Tänzer",
+				"pick-up artist": "Pick-Up Artist",
+				"party girl": "Partygirl",
+				"model": "Model",
+				"muscly guy": "Muskelmann",
+				"drunk person": "Betrunkene Person",
+				"shy person": "Schüchterne Person"
+			},
+			"zoo": {
+				"zookeeper": "Zoowärter",
+				"visitor": "Besucher",
+				"photographer": "Fotograf",
+				"child": "Kind",
+				"veterinarian": "Tierarzt",
+				"tourist": "Tourist",
+				"food vendor": "Essensverkäufer",
+				"cashier": "Kassierer",
+				"researcher": "Wissenschaftler"
 			}
 		}
 	}

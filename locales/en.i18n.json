@@ -75,6 +75,11 @@
 		"gas station": "Gas Station",
 		"harbor docks": "Harbor Docks",
 		"sightseeing bus": "Sightseeing Bus",
+		"amusement park": "Amusement Park",
+		"gaming convention": "Gaming Convention",
+		"ice hockey stadium": "Ice Hockey Stadium",
+		"night club": "Night Club",
+		"zoo": "Zoo",
 		"roles": {
 			"airplane": {
 				"first class passenger": "First Class Passenger",
@@ -562,6 +567,63 @@
 				"tour guide": "Tour Guide",
 				"photographer": "Photographer",
 				"lost person": "Lost Person"
+			},
+			"amusement park": {
+				"ride operator": "Ride Operator",
+				"parent": "Parent",
+				"food vendor": "Food Vendor",
+				"cashier": "Cashier",
+				"happy child": "Happy Child",
+				"annoying child": "Annoying Child",
+				"teenager": "Teenager",
+				"janitor": "Janitor",
+				"security guard": "Security Guard"
+			},
+			"gaming convention": {
+				"blogger": "Blogger",
+				"cosplayer": "Cosplayer",
+				"gamer": "Gamer",
+				"exhibitor": "Exhibitor",
+				"collector": "Collector",
+				"child": "Child",
+				"security guard": "Security Guard",
+				"geek": "Geek",
+				"shy person": "Shy Person",
+				"famous person": "Famous Person"
+			},
+			"ice hockey stadium": {
+				"hockey fan": "Hockey Fan",
+				"medic": "Medic",
+				"hockey player": "Hockey Player",
+				"food vendor": "Food Vendor",
+				"security guard": "Security Guard",
+				"goaltender": "Goaltender",
+				"coach": "Coach",
+				"referee": "Referee",
+				"spectator": "Spectator"
+			},
+			"night club": {
+				"regular": "Regular",
+				"bartender": "Bartender",
+				"security guard": "Security Guard",
+				"dancer": "Dancer",
+				"pick-up artist": "Pick-Up Artist",
+				"party girl": "Party Girl",
+				"model": "Model",
+				"muscly guy": "Muscly Guy",
+				"drunk person": "Drunk Person",
+				"shy person": "Shy Person"
+			},
+			"zoo": {
+				"zookeeper": "Zookeeper",
+				"visitor": "Visitor",
+				"photographer": "Photographer",
+				"child": "Child",
+				"veterinarian": "Veterinarian",
+				"tourist": "Tourist",
+				"food vendor": "Food Vendor",
+				"cashier": "Cashier",
+				"researcher": "Researcher"
 			}
 		}
 	}

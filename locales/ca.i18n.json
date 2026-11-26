@@ -74,6 +74,11 @@
 		"gas station": "Gasolinera",
 		"harbor docks": "Molls del port",
 		"sightseeing bus": "Bus turístic",
+		"amusement park": "Parc d'atraccions",
+		"gaming convention": "Convenció de videojocs",
+		"ice hockey stadium": "Estadi d'hoquei sobre gel",
+		"night club": "Club nocturn",
+		"zoo": "Zoològic",
 		"roles": {
 			"airplane": {
 				"first class passenger": "Passatger de primera classe",
@@ -537,6 +542,63 @@
 				"tour guide": "Guia turístic",
 				"photographer": "Fotògraf",
 				"lost person": "Persona que s'ha perdut"
+			},
+			"amusement park": {
+				"ride operator": "Operari d'atraccions",
+				"parent": "Pare/Mare",
+				"food vendor": "Venedor de menjar",
+				"cashier": "Taquiller",
+				"happy child": "Nen feliç",
+				"annoying child": "Nen emprenyador",
+				"teenager": "Adolescent",
+				"janitor": "Conserge",
+				"security guard": "Guarda de seguretat"
+			},
+			"gaming convention": {
+				"blogger": "Blogger",
+				"cosplayer": "Cosplayer",
+				"gamer": "Gamer",
+				"exhibitor": "Expositor",
+				"collector": "Col·leccionista",
+				"child": "Nen",
+				"security guard": "Guarda de seguretat",
+				"geek": "Geek",
+				"shy person": "Persona tímida",
+				"famous person": "Celebritat"
+			},
+			"ice hockey stadium": {
+				"hockey fan": "Aficionat",
+				"medic": "Metge",
+				"hockey player": "Jugador d'hoquei",
+				"food vendor": "Venedor de menjar",
+				"security guard": "Guarda de seguretat",
+				"goaltender": "Porter d'hoquei",
+				"coach": "Entrenador",
+				"referee": "Àrbitre",
+				"spectator": "Espectador"
+			},
+			"night club": {
+				"regular": "Client habitual",
+				"bartender": "Barman",
+				"security guard": "Guarda de seguretat",
+				"dancer": "Ballarí",
+				"pick-up artist": "Seductor professional",
+				"party girl": "Noia que va de festa",
+				"model": "Model",
+				"muscly guy": "Noi musculós",
+				"drunk person": "Borratxo",
+				"shy person": "Persona tímida"
+			},
+			"zoo": {
+				"zookeeper": "Guarda del zoològic",
+				"visitor": "Visitant",
+				"photographer": "Fotògraf",
+				"child": "Nen",
+				"veterinarian": "Veterinari",
+				"tourist": "Turista",
+				"food vendor": "Venedor de menjar",
+				"cashier": "Taquiller",
+				"researcher": "Investigador"
 			}
 		}
 	}

@@ -74,6 +74,11 @@
 		"gas station": "Bomba de gasolina",
 		"harbor docks": "Docas",
 		"sightseeing bus": "Autocarro Turístico",
+		"amusement park": "Parque de diversões",
+		"gaming convention": "Convenção de Jogos",
+		"ice hockey stadium": "Estádio de Hockey no gelo",
+		"night club": "Clube Noturno",
+		"zoo": "Zoo",
 		"roles": {
 			"airplane": {
 				"first class passenger": "Passageiro na Primeira Classe",
@@ -537,6 +542,63 @@
 				"tour guide": "Guia Turístico",
 				"photographer": "Fotógrafo",
 				"lost person": "Pessoa Perdida"
+			},
+			"amusement park": {
+				"ride operator": "Operador de Montanha-russa",
+				"parent": "Pai/Mãe",
+				"food vendor": "Vendedor de comida",
+				"cashier": "Empregado de caixa",
+				"happy child": "Criança Feliz",
+				"annoying child": "Criança irritante",
+				"teenager": "Adolescente",
+				"janitor": "Porteiro",
+				"security guard": "Segurança"
+			},
+			"gaming convention": {
+				"blogger": "Blogger",
+				"cosplayer": "Cosplayer",
+				"gamer": "Jogador",
+				"exhibitor": "Expositor",
+				"collector": "Colecionador",
+				"child": "Criança",
+				"security guard": "Seguranca",
+				"geek": "Nerd",
+				"shy person": "Pessoa Tímida",
+				"famous person": "Celebridade"
+			},
+			"ice hockey stadium": {
+				"hockey fan": "Fã de Hockey",
+				"medic": "Médico",
+				"hockey player": "Jogador de Hockey",
+				"food vendor": "Vendedor de comida",
+				"security guard": "Segurança",
+				"goaltender": "Guarda-Redes",
+				"coach": "Treinador",
+				"referee": "Árbitro",
+				"spectator": "Espectador"
+			},
+			"night club": {
+				"regular": "Cliente habitual",
+				"bartender": "Barman",
+				"security guard": "Segurança",
+				"dancer": "Dançarino",
+				"pick-up artist": "Engatatão",
+				"party girl": "Rapariga de festa",
+				"model": "Modelo",
+				"muscly guy": "Musculado/a",
+				"drunk person": "Bêbado/a",
+				"shy person": "Pessoa Envergonhada"
+			},
+			"zoo": {
+				"zookeeper": "Guarda do zoo",
+				"visitor": "Visitante",
+				"photographer": "Fotógrafo",
+				"child": "Criança",
+				"veterinarian": "Veterinário",
+				"tourist": "Turista",
+				"food vendor": "Vendedor de comida",
+				"cashier": "Caixeiro",
+				"researcher": "Investigador"
 			}
 		}
 	}

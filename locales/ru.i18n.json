@@ -75,6 +75,11 @@
 		"gas station": "Заправочная Станция",
 		"harbor docks": "Порт",
 		"sightseeing bus": "Экскурсионный Автобус",
+		"amusement park": "Лунапарк",
+		"gaming convention": "Выставка настольных игр",
+		"ice hockey stadium": "Хоккейная арена",
+		"night club": "Ночной клуб",
+		"zoo": "Зоопарк",
 		"roles": {
 			"airplane": {
 				"first class passenger": "Пассажир Первого Класса",
@@ -564,6 +569,63 @@
 				"flower seller": "Продавец цветов",
 				"grave digger": "Могильщик",
 				"gothic girl": "Девочка-гот"
+			},
+			"amusement park": {
+				"ride operator": "Посетитель",
+				"parent": "Родитель",
+				"food vendor": "Продавец еды",
+				"cashier": "Кассир",
+				"happy child": "Счастливый ребенок",
+				"annoying child": "Надоедливый ребенок",
+				"teenager": "Подросток",
+				"janitor": "Уборщик",
+				"security guard": "Охранник"
+			},
+			"gaming convention": {
+				"blogger": "Художник",
+				"cosplayer": "Косплеер",
+				"gamer": "Геймер",
+				"exhibitor": "Разработчик",
+				"collector": "Коллекционер",
+				"child": "Ребёнок",
+				"security guard": "Охранник",
+				"geek": "Гик",
+				"shy person": "Застенчивый",
+				"famous person": "Знаменитость"
+			},
+			"ice hockey stadium": {
+				"hockey fan": "Болельщик",
+				"medic": "Хоккеист",
+				"hockey player": "Хоккеист",
+				"food vendor": "Продавец еды",
+				"security guard": "Охранник",
+				"goaltender": "Вратарь",
+				"coach": "Тренер",
+				"referee": "Судья",
+				"spectator": "Болельщик"
+			},
+			"night club": {
+				"regular": "Завсегдатай",
+				"bartender": "Бармен",
+				"security guard": "Охранник",
+				"dancer": "Танцор",
+				"pick-up artist": "Соблазнитель",
+				"party girl": "Тусовщица",
+				"model": "Модель",
+				"muscly guy": "Накаченный парень",
+				"drunk person": "Пьяный",
+				"shy person": "Стеснительный"
+			},
+			"zoo": {
+				"zookeeper": "Работник по уходу",
+				"visitor": "Посетитель",
+				"photographer": "Фотограф",
+				"child": "Ребёнок",
+				"veterinarian": "Ветеринар",
+				"tourist": "Турист",
+				"food vendor": "Продавец еды",
+				"cashier": "Кассир",
+				"researcher": "Исследователь"
 			}
 		}
 	}

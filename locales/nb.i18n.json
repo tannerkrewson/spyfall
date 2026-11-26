@@ -74,6 +74,11 @@
 		"gas station": "Bensinstasjon",
 		"harbor docks": "Havnefront",
 		"sightseeing bus": "Turistbuss",
+		"amusement park": "Fornøyelsespark",
+		"gaming convention": "Spillmesse",
+		"ice hockey stadium": "Ishockeystadion",
+		"night club": "Natt klubb",
+		"zoo": "Dyrepark",
 		"roles": {
 			"airplane": {
 				"first class passenger": "Passasjer på første klasse",
@@ -537,6 +542,63 @@
 				"tour guide": "Turguide",
 				"photographer": "Fotograf",
 				"lost person": "Bortkommen person"
+			},
+			"amusement park": {
+				"ride operator": "Forlystelsesoperatør",
+				"parent": "Foreldre",
+				"food vendor": "Spisested",
+				"cashier": "Kasserer",
+				"happy child": "Gladt barn",
+				"annoying child": "Irriterende barn",
+				"teenager": "Tenåring",
+				"janitor": "Vaktmester",
+				"security guard": "Sikkerhetsvakt"
+			},
+			"gaming convention": {
+				"blogger": "Blogger",
+				"cosplayer": "Cosplayer",
+				"gamer": "Spiller",
+				"exhibitor": "Utstiller",
+				"collector": "Samler",
+				"child": "Barn",
+				"security guard": "Sikkerhetsvakt",
+				"geek": "Nerd",
+				"shy person": "Sjenert person",
+				"famous person": "Kjent person"
+			},
+			"ice hockey stadium": {
+				"hockey fan": "Ishockey Fan",
+				"medic": "Helsepersonell",
+				"hockey player": "Hockey spiller",
+				"food vendor": "Mat selger",
+				"security guard": "Sikkerhetsvakt",
+				"goaltender": "Målvakt",
+				"coach": "Trener",
+				"referee": "Dommer",
+				"spectator": "Tilskuer"
+			},
+			"night club": {
+				"regular": "Vanlig person",
+				"bartender": "Bartender",
+				"security guard": "Sikkerhets vakt",
+				"dancer": "Danser",
+				"pick-up artist": "Casanova (sjarmør)",
+				"party girl": "Party jente",
+				"model": "Modell",
+				"muscly guy": "Muskuløs mann",
+				"drunk person": "Fyllik",
+				"shy person": "Sjenert Person"
+			},
+			"zoo": {
+				"zookeeper": "Dyrepasser",
+				"visitor": "Besøkende",
+				"photographer": "Fotograf",
+				"child": "Barn",
+				"veterinarian": "Dyrelege",
+				"tourist": "Turist",
+				"food vendor": "Matselger",
+				"cashier": "Kasserer",
+				"researcher": "Forsker"
 			}
 		}
 	}

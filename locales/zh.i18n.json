@@ -75,6 +75,11 @@
 		"gas station": "加油站",
 		"harbor docks": "碼頭",
 		"sightseeing bus": "觀光巴士",
+		"amusement park": "遊樂園",
+		"gaming convention": "游戏公约",
+		"ice hockey stadium": "冰球場",
+		"night club": "夜店",
+		"zoo": "動物園",
 		"roles": {
 			"airplane": {
 				"first class passenger": "頭等艙乘客",
@@ -562,6 +567,63 @@
 				"tour guide": "導遊",
 				"photographer": "攝影師",
 				"lost person": "迷路的人"
+			},
+			"amusement park": {
+				"ride operator": "遊樂設施操作員",
+				"parent": "家長",
+				"food vendor": "食物攤販",
+				"cashier": "收銀員",
+				"happy child": "開心的小孩",
+				"annoying child": "惱人的小孩",
+				"teenager": "青少年",
+				"janitor": "門前警衛",
+				"security guard": "保全"
+			},
+			"gaming convention": {
+				"blogger": "博客",
+				"cosplayer": "Cosplay玩家",
+				"gamer": "遊戲玩家",
+				"exhibitor": "參展商",
+				"collector": "收藏家",
+				"child": "兒童",
+				"security guard": "保全",
+				"geek": "怪咖",
+				"shy person": "害羞的人",
+				"famous person": "名人"
+			},
+			"ice hockey stadium": {
+				"hockey fan": "冰球迷",
+				"medic": "醫療團隊",
+				"hockey player": "冰球選手",
+				"food vendor": "食物小販",
+				"security guard": "保全",
+				"goaltender": "守門員",
+				"coach": "教練",
+				"referee": "裁判",
+				"spectator": "觀眾"
+			},
+			"night club": {
+				"regular": "常客",
+				"bartender": "酒保",
+				"security guard": "保全",
+				"dancer": "舞者",
+				"pick-up artist": "把妹達人",
+				"party girl": "交際花",
+				"model": "模特兒",
+				"muscly guy": "肌肉男",
+				"drunk person": "喝醉酒的人",
+				"shy person": "害羞的人"
+			},
+			"zoo": {
+				"zookeeper": "動物園管理員",
+				"visitor": "參訪者",
+				"photographer": "攝影師",
+				"child": "兒童",
+				"veterinarian": "獸醫",
+				"tourist": "觀光客",
+				"food vendor": "食物小販",
+				"cashier": "收銀員",
+				"researcher": "研究員"
 			}
 		}
 	}

@@ -74,6 +74,11 @@
 		"gas station": "Bensinstation",
 		"harbor docks": "Hamnkaj",
 		"sightseeing bus": "Sightseeing-buss",
+		"amusement park": "Nöjespark",
+		"gaming convention": "Spelkonvent",
+		"ice hockey stadium": "Ishockeystadium",
+		"night club": "Nattklubb",
+		"zoo": "Zoo",
 		"roles": {
 			"airplane": {
 				"first class passenger": "1:a klass-passagerare",
@@ -537,6 +542,63 @@
 				"tour guide": "Tourguide",
 				"photographer": "Photograf",
 				"lost person": "Vilse Person"
+			},
+			"amusement park": {
+				"ride operator": "Nöjesparkoperatör",
+				"parent": "Förälder",
+				"food vendor": "Matförsäljare",
+				"cashier": "Kassör",
+				"happy child": "Glad Barn",
+				"annoying child": "Irriterande Barn",
+				"teenager": "Tonåring",
+				"janitor": "Städare",
+				"security guard": "Säkerhetsvakt"
+			},
+			"gaming convention": {
+				"blogger": "Bloggare",
+				"cosplayer": "Cosplayer",
+				"gamer": "Gamer",
+				"exhibitor": "Utställning",
+				"collector": "Samlare",
+				"child": "Barn",
+				"security guard": "Säkerhetsvakt",
+				"geek": "Nörd",
+				"shy person": "Blyg Person",
+				"famous person": "Kändis"
+			},
+			"ice hockey stadium": {
+				"hockey fan": "Hockeyfan",
+				"medic": "Sjukvårdare",
+				"hockey player": "Hockeyspelare",
+				"food vendor": "Matförsäljare",
+				"security guard": "Säkerhetsvakt",
+				"goaltender": "Målvakt",
+				"coach": "Coach",
+				"referee": "Domare",
+				"spectator": "Åskådare"
+			},
+			"night club": {
+				"regular": "Stamkund",
+				"bartender": "Bartender",
+				"security guard": "Säkerhetsvakt",
+				"dancer": "Dansare",
+				"pick-up artist": "Charmör",
+				"party girl": "Festtjej",
+				"model": "Modell",
+				"muscly guy": "Muskelberg",
+				"drunk person": "Full Person",
+				"shy person": "Blyg Person"
+			},
+			"zoo": {
+				"zookeeper": "Zooskötare",
+				"visitor": "Besökare",
+				"photographer": "Photograf",
+				"child": "Barn",
+				"veterinarian": "Veterinär",
+				"tourist": "Turist",
+				"food vendor": "Matförsäljare",
+				"cashier": "Kassör",
+				"researcher": "Forskare"
 			}
 		}
 	}

@@ -74,6 +74,11 @@
 		"gas station": "ปั้มน้ำมัน",
 		"harbor docks": "คนคุมท่าเรือ",
 		"sightseeing bus": "รถบัสท่องเที่ยว",
+		"amusement park": "สวนสนุก",
+		"gaming convention": "งานเกม",
+		"ice hockey stadium": "สนามฮ็อกกี้",
+		"night club": "ไนท์คลับ",
+		"zoo": "สวนสัตว์",
 		"roles": {
 			"airplane": {
 				"first class passenger": "ผู้โดยสารชั้นหนึ่ง",
@@ -537,6 +542,63 @@
 				"tour guide": "ไกด์",
 				"photographer": "ช่างภาพ",
 				"lost person": "คนหลงทาง"
+			},
+			"amusement park": {
+				"ride operator": "คนควบคุมรถราง",
+				"parent": "ผู้ปกครอง",
+				"food vendor": "ผู้ขายอาหาร",
+				"cashier": "แคชเชียร์",
+				"happy child": "เด็กอารมณ์ดี",
+				"annoying child": "เด็กที่น่ารำคาญ",
+				"teenager": "วัยรุ่น",
+				"janitor": "ภารโรง",
+				"security guard": "ยาม"
+			},
+			"gaming convention": {
+				"blogger": "บล็อกเกอร์",
+				"cosplayer": "นักคอสเพลย์",
+				"gamer": "เกมเมอร์",
+				"exhibitor": "นักแสดง",
+				"collector": "นักสะสม",
+				"child": "เด็ก",
+				"security guard": "ยาม",
+				"geek": "กี๊ค",
+				"shy person": "คนขี้อาย",
+				"famous person": "คนดัง"
+			},
+			"ice hockey stadium": {
+				"hockey fan": "ฮ็อกกี้แฟน",
+				"medic": "แพทย์สนาม",
+				"hockey player": "ผู้เล่น",
+				"food vendor": "ผู้ขายอาหาร",
+				"security guard": "ยาม",
+				"goaltender": "ผู้รักษาประตู",
+				"coach": "โคช",
+				"referee": "ผู้ตัดสิน",
+				"spectator": "ผู้ชม"
+			},
+			"night club": {
+				"regular": "เจ้าประจำ",
+				"bartender": "บาร์เทนเดอร์",
+				"security guard": "ยาม",
+				"dancer": "แด๊นซ์เซอร์",
+				"pick-up artist": "ศิลปิน",
+				"party girl": "สาวขาปาร์ตี้",
+				"model": "นางแบบ",
+				"muscly guy": "ผู้ชายกล้ามโต",
+				"drunk person": "คนเมา",
+				"shy person": "คนขี้อาย"
+			},
+			"zoo": {
+				"zookeeper": "ผู้ดูแลสวนสัตว์",
+				"visitor": "ผู้เยี่ยมชม",
+				"photographer": "ช่างภาพ",
+				"child": "เด็ก",
+				"veterinarian": "สัตวแพทย์",
+				"tourist": "นักท่องเที่ยว",
+				"food vendor": "ผู้ขายอาหาร",
+				"cashier": "แคชเชียร์",
+				"researcher": "นักวิจัย"
 			}
 		}
 	}

@@ -74,6 +74,11 @@
 		"gas station": "Trạm xăng",
 		"harbor docks": "Bến cảng",
 		"sightseeing bus": "Xe buýt tham quan",
+		"amusement park": "Công viên giải trí",
+		"gaming convention": "Hội nghị chơi game",
+		"ice hockey stadium": "Sân vận động khúc côn cầu trên băng",
+		"night club": "Câu lạc bộ đêm",
+		"zoo": "Sở thú",
 		"roles": {
 			"airplane": {
 				"first class passenger": "Hành khách hạng sang",
@@ -537,6 +542,63 @@
 				"tour guide": "Hướng dẫn viên du lịch",
 				"photographer": "Nhiếp ảnh gia",
 				"lost person": "Người bị mất tích"
+			},
+			"amusement park": {
+				"ride operator": "Người điều khiển trò chơi",
+				"parent": "Ba má",
+				"food vendor": "Người bán thực phẩm",
+				"cashier": "Người thu tiền",
+				"happy child": "Một đứa trẻ đang vui",
+				"annoying child": "Đứa trẽ khó chiệu",
+				"teenager": "Thiếu niên",
+				"janitor": "Nhân viên vệ sinh",
+				"security guard": "Nhân viên bảo vệ"
+			},
+			"gaming convention": {
+				"blogger": "Người viết blog",
+				"cosplayer": "Người hóa trang",
+				"gamer": "Game thủ",
+				"exhibitor": "Người triển lãm",
+				"collector": "Người sưu tầm",
+				"child": "Đứa trẻ",
+				"security guard": "Bảo vệ",
+				"geek": "Người đam mê các hoạt động trí não",
+				"shy person": "Người nhút nhát",
+				"famous person": "Người nổi tiếng"
+			},
+			"ice hockey stadium": {
+				"hockey fan": "Người hâm mộ khúc côn cầu trên băng",
+				"medic": "Bác sĩ",
+				"hockey player": "Cầu thủ khúc côn cầu",
+				"food vendor": "Người bán thực phẩm",
+				"security guard": "Cầu thủ bảo vệ lưới",
+				"goaltender": "Cầu thủ bảo vệ lưới",
+				"coach": "Huấn luyện viên",
+				"referee": "Trọng tài",
+				"spectator": "Khán giả"
+			},
+			"night club": {
+				"regular": "Người tới thường xuyên",
+				"bartender": "Nhân viên quầy rượu",
+				"security guard": "Nhân viên bảo vệ",
+				"dancer": "Vũ công",
+				"pick-up artist": "Nghê sĩ tiếp người",
+				"party girl": "Cô gái tiệc tùng",
+				"model": "Người mẫu",
+				"muscly guy": "Chàng trai đô con",
+				"drunk person": "Thằng say rượu",
+				"shy person": "Người nhút nhát"
+			},
+			"zoo": {
+				"zookeeper": "Nhân viên vườn thú",
+				"visitor": "Khách thăm quan",
+				"photographer": "Nhiếp ảnh gia",
+				"child": "Đứa trẻ",
+				"veterinarian": "Bác sĩ thú y",
+				"tourist": "Khách du lịch",
+				"food vendor": "Người bán thực phẩm",
+				"cashier": "Thu ngân",
+				"researcher": "Nhà nghiên cứu"
 			}
 		}
 	}

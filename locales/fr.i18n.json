@@ -74,6 +74,11 @@
 		"gas station": "Station service",
 		"harbor docks": "Port",
 		"sightseeing bus": "Bus de tourisme",
+		"amusement park": "Parc d'attractions",
+		"gaming convention": "Salon de jeux vidéos",
+		"ice hockey stadium": "Stade de hockey sur glace",
+		"night club": "Boîte de nuit",
+		"zoo": "Zoo",
 		"roles": {
 			"airplane": {
 				"first class passenger": "Passager de première classe",
@@ -537,6 +542,63 @@
 				"tour guide": "Guide",
 				"photographer": "Photographe",
 				"lost person": "Personne perdue"
+			},
+			"amusement park": {
+				"ride operator": "Opérateur de manège",
+				"parent": "Parent",
+				"food vendor": "Vendeur de malbouffe",
+				"cashier": "Caissier",
+				"happy child": "Enfant joyeux",
+				"annoying child": "Enfant énervant",
+				"teenager": "Adolescent",
+				"janitor": "Concierge",
+				"security guard": "Garde de sécurité"
+			},
+			"gaming convention": {
+				"blogger": "Blogueur",
+				"cosplayer": "Cosplayer",
+				"gamer": "Gamer",
+				"exhibitor": "Exposant",
+				"collector": "Collectionneur",
+				"child": "Enfant",
+				"security guard": "Agent de sécurité",
+				"geek": "Geek",
+				"shy person": "Personne timide",
+				"famous person": "Célébrité"
+			},
+			"ice hockey stadium": {
+				"hockey fan": "Fan de hockey",
+				"medic": "Médecin",
+				"hockey player": "Joueur de hockey",
+				"food vendor": "Vendeur de hot-dogs",
+				"security guard": "Agent de sécurité",
+				"goaltender": "Gardien de but",
+				"coach": "Entraîneur",
+				"referee": "Arbitre",
+				"spectator": "Spectateur"
+			},
+			"night club": {
+				"regular": "Habitué",
+				"bartender": "Barman",
+				"security guard": "Garde de sécurité",
+				"dancer": "Danseur",
+				"pick-up artist": "Dragueur",
+				"party girl": "Fille de fête",
+				"model": "Modèle",
+				"muscly guy": "Gars musclé",
+				"drunk person": "Personne ivre",
+				"shy person": "Personne timide"
+			},
+			"zoo": {
+				"zookeeper": "Gardien de zoo",
+				"visitor": "Visiteur",
+				"photographer": "Photographe",
+				"child": "Enfant",
+				"veterinarian": "Vétérinaire",
+				"tourist": "Touriste",
+				"food vendor": "Vendeur de hot-dogs",
+				"cashier": "Caissier",
+				"researcher": "Zoologue"
 			}
 		}
 	}
