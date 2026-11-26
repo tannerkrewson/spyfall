@@ -10,24 +10,34 @@ nova?.defineGame(game);
 
 function Spyfall() {
 	const [state, setState] = useState(() => nova?.state.get());
+	const [partyPlayers, setPartyPlayers] = useState(() => nova?.players ?? []);
 	const [connection, setConnection] = useState(() => nova?.connectionStatus);
 	const [error, setError] = useState("");
 	const [ended, setEnded] = useState(false);
 
 	useEffect(() => {
 		if (!nova) return;
+		const syncParty = () => setPartyPlayers([...nova.players]);
+		const syncState = () => setState(nova.state.get());
 		const unsubscribe = [
 			nova.state.onChange(setState),
-			nova.onStart(() => setState(nova.state.get())),
+			nova.onStart(syncState),
+			nova.onPlayerJoin(syncParty),
+			nova.onPlayerLeave(syncParty),
 			nova.onEnd(() => setEnded(true)),
-			nova.onConnectionChange(setConnection),
+			nova.onConnectionChange((status) => {
+				setConnection(status);
+				syncParty();
+			}),
 			nova.onError(({ message }) => setError(message)),
 		];
+		syncParty();
+		syncState();
 		try {
 			nova.ready();
 		} catch (error) {
 			// A reloaded frame can receive the start event before React mounts.
-			if (error?.code !== "already_started") throw error;
+			if (error?.code !== "already_started") setError(error.message);
 		}
 		return () => unsubscribe.forEach((stop) => stop());
 	}, []);
@@ -63,6 +73,7 @@ function Spyfall() {
 			) : (
 				<Lobby
 					gameState={state}
+					partyPlayers={partyPlayers}
 					dispatch={dispatch}
 					isLeader={isLeader}
 					minPlayers={game.minPlayers}

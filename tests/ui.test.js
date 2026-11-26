@@ -131,6 +131,9 @@ test("separates the lobby settings from the roster and renders translated round 
 							code: "already_started",
 						});
 				},
+				players,
+				onPlayerJoin: noop,
+				onPlayerLeave: noop,
 				onStart: noop,
 				onEnd: noop,
 				onConnectionChange: noop,
@@ -199,6 +202,68 @@ test("separates the lobby settings from the roster and renders translated round 
 		expect(await page.locator(".current-role-name").textContent()).toBe("Camera Man");
 		expect(await page.locator(".game-countdown").textContent()).toBe("8:00");
 		expect(errors).toEqual([]);
+	} finally {
+		await page.close();
+	}
+});
+
+test("shows the party lobby before the first game view and enables start when it arrives", async () => {
+	const page = await browser.newPage({ locale: "en-US" });
+	try {
+		await page.addInitScript(() => {
+			const players = ["Ada", "Bea"].map((name) => ({ id: name, name }));
+			const noop = () => () => {};
+			let view = null;
+			let syncView, joined;
+			window.nova = {
+				players,
+				player: players[0],
+				leaderId: players[0].id,
+				defineGame() {},
+				ready() {},
+				onPlayerJoin(handler) {
+					joined = handler;
+					return () => {};
+				},
+				onPlayerLeave: noop,
+				onStart: noop,
+				onEnd: noop,
+				onConnectionChange: noop,
+				onError: noop,
+				state: {
+					get: () => view,
+					onChange(handler) {
+						syncView = handler;
+						return () => {};
+					},
+				},
+			};
+			window.addPartyPlayer = () => {
+				const player = { id: "Cam", name: "Cam" };
+				players.push(player);
+				joined(player);
+			};
+			window.receiveLobby = () => {
+				view = {
+					status: "lobby",
+					players: players.map((player) => ({ ...player, connected: true })),
+					currentRoundNum: 0,
+				};
+				syncView(view);
+			};
+		});
+		await page.goto(new URL("game.html", base).href);
+		const start = page.getByRole("button", { name: "Start Game" });
+		await start.waitFor();
+		expect(await start.isDisabled()).toBe(true);
+		expect(await page.locator(".lobby-player-list li").allTextContents()).toEqual(["Ada", "Bea"]);
+		await page.evaluate(() => window.addPartyPlayer());
+		await page.getByText("Cam", { exact: true }).waitFor();
+		expect(await start.isDisabled()).toBe(true);
+		await page.evaluate(() => window.receiveLobby());
+		await page.waitForFunction(() => !document.querySelector(".btn-start").disabled);
+		expect(await page.getByRole("button", { name: "Game Settings" }).isVisible()).toBe(true);
+		expect(await page.getByText("Connecting to the Spyfall game…").count()).toBe(0);
 	} finally {
 		await page.close();
 	}
