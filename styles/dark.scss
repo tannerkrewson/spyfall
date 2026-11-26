@@ -52,3 +52,8 @@ html[data-theme="dark"] body .status-container .btn-toggle-status-left {
 	border-color: transparent;
 	background: transparent;
 }
+
+html[data-theme="dark"] body .landing-actions > [data-primary] {
+	background-color: #373d46;
+	border-color: #788290;
+}

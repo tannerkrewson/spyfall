@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from "react";
+import React, { useEffect, useRef, useState } from "react";
 import { createRoot } from "react-dom/client";
 import App from "./_app";
 import Home from "./index";
@@ -8,16 +8,23 @@ const isRulesPage = () => window.location.pathname.endsWith("/how-to-play.html")
 
 function Site() {
 	const [rules, setRules] = useState(isRulesPage);
+	const focusHeading = useRef(false);
 
 	useEffect(() => {
-		const onPopState = () => setRules(isRulesPage());
+		const onPopState = () => {
+			focusHeading.current = true;
+			setRules(isRulesPage());
+		};
 		window.addEventListener("popstate", onPopState);
 		return () => window.removeEventListener("popstate", onPopState);
 	}, []);
 
 	useEffect(() => {
 		document.title = rules ? "How to Play Spyfall" : "Spyfall";
-		document.querySelector("main h1, main h3")?.focus({ preventScroll: true });
+		if (focusHeading.current) {
+			focusHeading.current = false;
+			document.querySelector("main h1, main h3")?.focus({ preventScroll: true });
+		}
 	}, [rules]);
 
 	function navigate(event) {
@@ -31,6 +38,7 @@ function Site() {
 		)
 			return;
 		event.preventDefault();
+		focusHeading.current = true;
 		window.history.pushState(null, "", event.currentTarget.href);
 		setRules(isRulesPage());
 		window.scrollTo(0, 0);

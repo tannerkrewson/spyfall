@@ -63,6 +63,22 @@ h5 {
 	margin-bottom: 16px;
 }
 
+.spyfall-home {
+	padding: clamp(2.75rem, 8vw, 5rem) 1rem 2.5rem;
+	text-align: center;
+}
+
+.spyfall-home h1 {
+	margin: 0 0 2.4rem;
+	font-size: clamp(2.6rem, 5vw, 3.5rem);
+	line-height: 1.2;
+	letter-spacing: -0.025em;
+}
+
+.spyfall-home h1:focus {
+	outline: none;
+}
+
 .landing-actions {
 	display: grid;
 	grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -86,14 +102,28 @@ h5 {
 	white-space: normal;
 }
 
-.landing-support {
-	grid-column: 1 / -1;
+.landing-actions > [data-primary] {
+	background-color: #e9edf1;
+	border-color: #c5ccd4;
 }
 
-.landing-support .bmc-button {
-	width: 100% !important;
-	margin: 0;
-	justify-content: center;
+.landing-support {
+	margin-top: 2.25rem;
+}
+
+.bmc-button {
+	display: inline-block;
+	border-radius: 0.65rem;
+}
+
+.bmc-button img {
+	display: block;
+	width: 14rem;
+	height: auto;
+}
+
+body:has(.spyfall-home) .main-content > hr {
+	display: none;
 }
 
 body:has(.spyfall-home) .main-content > button {

@@ -34,6 +34,11 @@ test("shows legible, separated landing links at phone and desktop widths", async
 			await page.goto(base);
 			const links = page.locator(".landing-actions > a");
 			await links.first().waitFor();
+			const heading = page.getByRole("heading", { name: "Welcome to Spyfall" });
+			expect(await heading.evaluate((element) => document.activeElement === element)).toBe(false);
+			const coffee = page.getByRole("img", { name: "Buy me a coffee" });
+			await coffee.waitFor();
+			expect(await coffee.evaluate((image) => image.complete && image.naturalWidth > 0)).toBe(true);
 			const [play, rules] = await links.evaluateAll((elements) =>
 				elements.map((link) => {
 					const { x, y, width, height } = link.getBoundingClientRect();
