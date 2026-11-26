@@ -32,16 +32,27 @@ test("shows legible, separated landing links at phone and desktop widths", async
 		const page = await browser.newPage({ colorScheme: "dark", viewport: { width, height: 800 } });
 		try {
 			await page.goto(base);
-			const links = page.locator(".landing-actions a");
+			const links = page.locator(".landing-actions > a");
 			await links.first().waitFor();
 			const [play, rules] = await links.evaluateAll((elements) =>
 				elements.map((link) => {
 					const { x, y, width, height } = link.getBoundingClientRect();
-					return { x, y, width, height, color: getComputedStyle(link).color };
+					return {
+						x,
+						y,
+						width,
+						height,
+						color: getComputedStyle(link).color,
+						casing: getComputedStyle(link).textTransform,
+					};
 				}),
 			);
 			expect(play.color).toBe("rgb(255, 255, 255)");
 			expect(rules.color).toBe("rgb(255, 255, 255)");
+			expect(play.casing).toBe("none");
+			expect(rules.casing).toBe("none");
+			expect(play.width).toBeCloseTo(rules.width);
+			expect(play.height).toBeCloseTo(rules.height);
 			expect(rules.x >= play.x + play.width + 8 || rules.y >= play.y + play.height + 8).toBe(true);
 			expect(Math.max(play.x + play.width, rules.x + rules.width)).toBeLessThanOrEqual(width);
 		} finally {
@@ -64,7 +75,7 @@ test("navigates between home and rules without replacing the dark document", asy
 		await page.waitForURL("**/how-to-play.html");
 		await page.getByRole("heading", { name: "How to Play Spyfall" }).waitFor();
 		await page.getByRole("link", { name: "Back to Spyfall" }).click();
-		await page.getByRole("heading", { name: "Spyfall", exact: true }).waitFor();
+		await page.getByRole("heading", { name: "Welcome to Spyfall", exact: true }).waitFor();
 		await page.goBack();
 		await page.getByRole("heading", { name: "How to Play Spyfall" }).waitFor();
 		expect(navigations).toEqual([]);

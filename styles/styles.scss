@@ -63,57 +63,41 @@ h5 {
 	margin-bottom: 16px;
 }
 
-.landing {
-	max-width: 44rem;
-	margin: clamp(4rem, 12vh, 10rem) auto 3rem;
-	text-align: center;
-
-	h1 {
-		font-size: clamp(4.8rem, 10vw, 7.6rem);
-		font-weight: 700;
-		margin-bottom: 1rem;
-	}
-
-	p {
-		max-width: 34rem;
-		margin: 0 auto 2.5rem;
-		line-height: 1.6;
-	}
+.landing-actions {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 1rem;
+	max-width: 38rem;
+	margin: 0 auto;
 }
 
-.landing-actions {
+.landing-actions > .button {
 	display: flex;
-	flex-wrap: wrap;
 	align-items: center;
 	justify-content: center;
-	gap: 1rem 2rem;
+	min-height: 44px;
+	height: auto;
+	margin: 0;
+	padding: 0.75rem 1rem;
+	font-size: 1.4rem;
+	line-height: 1.25;
+	letter-spacing: normal;
+	text-transform: none;
+	white-space: normal;
 }
 
-.landing .landing-play {
-	padding: 0.85rem 1.5rem;
-	border: 1px solid transparent;
-	border-radius: 0.6rem;
-	background: #a8233e;
-	color: white;
-	font-weight: 700;
-	text-decoration: none;
-
-	&:hover,
-	&:focus-visible {
-		background: #8f1d34;
-	}
+.landing-support {
+	grid-column: 1 / -1;
 }
 
-.landing .landing-rules,
-.landing .landing-support {
-	color: inherit;
-	text-underline-offset: 0.2em;
+.landing-support .bmc-button {
+	width: 100% !important;
+	margin: 0;
+	justify-content: center;
 }
 
-.landing .landing-support {
-	display: inline-block;
-	margin-top: 2rem;
-	font-size: 0.85em;
+body:has(.spyfall-home) .main-content > button {
+	text-transform: none;
 }
 
 .adspace {

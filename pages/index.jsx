@@ -1,24 +1,24 @@
 import React from "react";
+import BuyMe from "../components/BuyMe";
+import { useI18n } from "../locales";
 
 export default function Home({ navigate }) {
+	const t = useI18n();
 	return (
-		<section className="landing">
-			<h1 tabIndex={-1}>Spyfall</h1>
-			<p>
-				Everyone knows the location except the spy. Ask questions, trade suspicions, and see who
-				gives themselves away.
-			</p>
+		<div className="main-menu spyfall-home">
+			<h3 tabIndex={-1}>{t("ui.welcome to spyfall")}</h3>
+			<hr />
 			<div className="landing-actions">
-				<a className="landing-play" href="https://rocketcrab.com/transfer/tk-spyfall">
+				<a className="button" href="https://rocketcrab.com/transfer/tk-spyfall">
 					Play in Rocketcrab
 				</a>
-				<a className="landing-rules" href="./how-to-play.html" onClick={navigate}>
+				<a className="button" href="./how-to-play.html" onClick={navigate}>
 					How to Play
 				</a>
+				<div className="landing-support">
+					<BuyMe />
+				</div>
 			</div>
-			<a className="landing-support" href="https://www.buymeacoffee.com/tannerkrewson">
-				Buy me a taco
-			</a>
-		</section>
+		</div>
 	);
 }

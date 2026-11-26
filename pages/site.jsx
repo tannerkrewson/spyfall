@@ -37,7 +37,7 @@ function Site() {
 	}
 
 	return (
-		<App compact={!rules}>
+		<App>
 			<main>{rules ? <HowToPlay navigate={navigate} /> : <Home navigate={navigate} />}</main>
 		</App>
 	);
