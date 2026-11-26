@@ -446,7 +446,9 @@
 				"secretary of state": "وزير خارجية",
 				"speaker": "متحدث",
 				"secretary general": "الأمين العام",
-				"lobbyist": "عضو مجموعة ضغط"
+				"lobbyist": "عضو مجموعة ضغط",
+				"blowhard": "شخص متفاخر",
+				"secretary-general": "الأمين العام"
 			},
 			"candy factory": {
 				"candy maker": "صانع حلوى",
@@ -550,6 +552,18 @@
 				"tour guide": "Tour Guide",
 				"photographer": "Photographer",
 				"lost person": "Lost Person"
+			},
+			"cemetery": {
+				"priest": "قسيس",
+				"grave robber": "ناهب قبور",
+				"poet": "شاعر",
+				"mourning person": "شخص في حداد",
+				"gatekeeper": "حارس",
+				"dead person": "شخص ميت",
+				"relative": "قريب",
+				"flower seller": "بائع ورود",
+				"grave digger": "حفار قبور",
+				"gothic girl": "فتاة مكتئبة"
 			}
 		}
 	}

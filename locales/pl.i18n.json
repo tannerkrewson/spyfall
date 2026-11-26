@@ -446,7 +446,9 @@
 				"secretary of state": "Sekretarz Stanu",
 				"speaker": "Mówca",
 				"secretary general": "Sekretarz Generalny",
-				"lobbyist": "Lobbysta"
+				"lobbyist": "Lobbysta",
+				"blowhard": "Ważniak",
+				"secretary-general": "Sekretarz generalny"
 			},
 			"candy factory": {
 				"candy maker": "Twórca Cukierków",
@@ -550,6 +552,18 @@
 				"tour guide": "Pilot Wycieczki",
 				"photographer": "Fotograf",
 				"lost person": "Zagubiona Osoba"
+			},
+			"cemetery": {
+				"priest": "Ksiądz",
+				"grave robber": "Hiena Cmentarna",
+				"poet": "Poeta",
+				"mourning person": "Osoba w żałobie",
+				"gatekeeper": "Bramkarz",
+				"dead person": "Zmarły",
+				"relative": "Krewny",
+				"flower seller": "Sprzedawca Kwiatów",
+				"grave digger": "Grabarz",
+				"gothic girl": "Gotka"
 			}
 		}
 	}

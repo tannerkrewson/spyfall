@@ -550,6 +550,18 @@
 				"tour guide": "راهنمای تور",
 				"photographer": "عکاس",
 				"lost person": "شخص گم‌شده"
+			},
+			"cemetery": {
+				"priest": "آخوند فاتحه خون",
+				"grave robber": "گور کن",
+				"poet": "شاعر",
+				"mourning person": "عزادار",
+				"gatekeeper": "نگهبان",
+				"dead person": "مرده",
+				"relative": "آشنایان خدابیامرز",
+				"flower seller": "گل فروش",
+				"grave digger": "گور کن",
+				"gothic girl": "یه دختری که باباش مرده"
 			}
 		}
 	}

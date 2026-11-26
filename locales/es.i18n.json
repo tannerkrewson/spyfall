@@ -550,6 +550,18 @@
 				"tour guide": "Guía Turístico",
 				"photographer": "Fotógrafo",
 				"lost person": "Persona Perdida"
+			},
+			"cemetery": {
+				"priest": "Sacerdote",
+				"grave robber": "Profanador de tumbas",
+				"poet": "Poeta",
+				"mourning person": "Persona de luto",
+				"gatekeeper": "Guarda",
+				"dead person": "Persona muerta",
+				"relative": "Pariente",
+				"flower seller": "Vendedor de flores",
+				"grave digger": "Sepulturero",
+				"gothic girl": "Niña gótica"
 			}
 		}
 	}

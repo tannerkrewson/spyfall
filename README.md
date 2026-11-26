@@ -36,3 +36,9 @@ Vite prints the local URL. Run `npx playwright install chromium` once, then run
 `npm run build` produces the GitHub Pages site in `dist/`. To test the game in
 Rocketcrab Nova, paste `dist/game.html` into the Nova editor. The game uses the
 party for player identities and multiplayer state.
+
+## Credits
+
+Some location names, role names, and translations are adapted from
+[adrianocola/spyfall](https://github.com/adrianocola/spyfall) under the MIT License.
+See [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md).

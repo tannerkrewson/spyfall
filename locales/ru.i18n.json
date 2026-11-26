@@ -446,7 +446,9 @@
 				"secretary of state": "Государственный Секретарь",
 				"speaker": "Спикер",
 				"secretary general": "Генеральный Секретарь",
-				"lobbyist": "Лоббист"
+				"lobbyist": "Лоббист",
+				"blowhard": "Хвастун",
+				"secretary-general": "Генеральный секретарь"
 			},
 			"candy factory": {
 				"candy maker": "Кондитер",
@@ -550,6 +552,18 @@
 				"tour guide": "Гид",
 				"photographer": "Фотограф",
 				"lost person": "Потерявшийся Человек"
+			},
+			"cemetery": {
+				"priest": "Священник",
+				"grave robber": "Расхититель могил",
+				"poet": "Поэт",
+				"mourning person": "Скорбящий",
+				"gatekeeper": "Сторож",
+				"dead person": "Труп",
+				"relative": "Рожственник",
+				"flower seller": "Продавец цветов",
+				"grave digger": "Могильщик",
+				"gothic girl": "Девочка-гот"
 			}
 		}
 	}
