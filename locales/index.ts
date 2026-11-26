@@ -1,4 +1,4 @@
-import { createContext, createElement, useContext, useState } from "react";
+import { createContext, createElement, useContext, useEffect, useState } from "react";
 
 const files = import.meta.glob("./*.i18n.json", { eager: true, import: "default" });
 const LocaleContext = createContext({ locale: "en", setLocale: (_locale: string) => {} });
@@ -15,6 +15,9 @@ export function I18nProvider({ children }) {
 		const choices = [browserLocale, browserLocale.split("-")[0]];
 		return choices.find(messages) ?? "en";
 	});
+	useEffect(() => {
+		document.documentElement.lang = locale;
+	}, [locale]);
 	return createElement(LocaleContext.Provider, { value: { locale, setLocale } }, children);
 }
 

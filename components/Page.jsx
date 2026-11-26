@@ -7,7 +7,7 @@ const Page = ({ children, theme, onThemeChange }) => {
 	const lang = useCurrentLocale();
 	const dir = ["ar", "fa", "he"].includes(lang) ? "rtl" : "ltr";
 	return (
-		<div dir={dir} className={`container dir-${dir} lang-${lang}`}>
+		<div dir={dir} className={`container dir-${dir}`}>
 			<div className="main-content">
 				{children}
 				<hr />
