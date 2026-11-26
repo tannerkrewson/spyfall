@@ -47,3 +47,8 @@ html[data-theme="dark"] body .box-striked {
 	background-color: #333 !important;
 	color: grey !important;
 }
+
+html[data-theme="dark"] body .status-container .btn-toggle-status-left {
+	border-color: transparent;
+	background: transparent;
+}

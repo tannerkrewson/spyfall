@@ -149,7 +149,21 @@ test("separates the lobby settings from the roster and renders translated round 
 			};
 		});
 		await page.goto(new URL("game.html", base).href);
-		await page.getByRole("button", { name: "Game Settings" }).click();
+		const showSettings = page.getByRole("button", { name: "tap to show" });
+		await showSettings.waitFor();
+		expect(await showSettings.getAttribute("aria-expanded")).toBe("false");
+		const header = page.locator(".status-container-header");
+		const padding = () =>
+			header.evaluate((element) => parseFloat(getComputedStyle(element).paddingTop));
+		const collapsedPadding = await padding();
+		expect(await showSettings.evaluate((element) => getComputedStyle(element).borderTopStyle)).toBe(
+			"solid",
+		);
+		await showSettings.click();
+		expect(
+			await page.getByRole("button", { name: "tap to hide" }).getAttribute("aria-expanded"),
+		).toBe("true");
+		expect(collapsedPadding).toBeGreaterThan(await padding());
 		await page.getByLabel("Location Pack:").waitFor();
 		const roster = await page.locator(".lobby-player-list li").last().boundingBox();
 		const settings = await page.getByRole("button", { name: "Game Settings" }).boundingBox();

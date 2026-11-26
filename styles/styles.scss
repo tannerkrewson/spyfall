@@ -580,3 +580,56 @@ hr {
 	display: block !important;
 	border-top: none;
 }
+
+.status-container {
+	border-block: 1px solid #aaa;
+	margin-bottom: 1em;
+}
+
+.status-container-header {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 0.75rem;
+	padding-block: 0.5rem;
+}
+
+.status-container[data-expanded="false"] .status-container-header {
+	padding-block: 1rem;
+}
+
+.status-container-content {
+	margin-block: 1rem;
+}
+
+.status-container .btn-toggle-status {
+	height: auto;
+	min-height: 32px;
+	margin: 0;
+	padding: 0.35rem 0.85rem;
+	line-height: 1.2;
+	font-size: 14px;
+	text-transform: none;
+	white-space: normal;
+	letter-spacing: normal;
+}
+
+.status-container .btn-toggle-status-left {
+	border-color: transparent;
+	background: transparent;
+	text-align: start;
+}
+
+.status-container .btn-toggle-status-right {
+	border-color: #888;
+	border-radius: 0.5rem;
+}
+
+.status-container .btn-toggle-status-right:hover {
+	border-color: currentColor;
+}
+
+.status-container .btn-toggle-status:focus-visible {
+	outline: 2px solid currentColor;
+	outline-offset: 2px;
+}

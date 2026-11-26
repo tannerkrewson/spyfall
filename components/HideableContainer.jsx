@@ -1,63 +1,38 @@
-import React, { useState } from "react";
+import React, { useId, useState } from "react";
 import { useI18n } from "../locales";
 
 const HideableContainer = ({ children, initialHidden, title }) => {
 	const [showContent, setShowContent] = useState(!initialHidden);
+	const contentId = useId();
 	const t = useI18n();
+	const toggle = () => setShowContent((visible) => !visible);
 
 	return (
-		<>
-			<div className="status-container">
+		<div className="status-container" data-expanded={showContent}>
+			<div className="status-container-header">
 				<button
+					type="button"
 					className="btn-toggle-status btn-toggle-status-left"
-					onClick={() => setShowContent(!showContent)}
+					onClick={toggle}
+					aria-expanded={showContent}
+					aria-controls={contentId}
 				>
 					{title}
 				</button>
 				<button
+					type="button"
 					className="btn-toggle-status btn-toggle-status-right"
-					onClick={() => setShowContent(!showContent)}
+					onClick={toggle}
+					aria-expanded={showContent}
+					aria-controls={contentId}
 				>
 					{t(showContent ? "ui.hide" : "ui.show")}
 				</button>
-
+			</div>
+			<div id={contentId} hidden={!showContent}>
 				{showContent && children}
 			</div>
-			<style>{`
-                .status-container {
-                    border-top: 1px solid #e1e1e1;
-                    border-bottom: 1px solid #e1e1e1;
-                    position: relative;
-                    min-height: 18px;
-                    margin-bottom: 1em;
-                }
-                
-                .status-container-content {
-                    margin-top: 16px;
-                    margin-bottom: 10px;
-                }
-
-                .btn-toggle-status-left {
-                    left: -10px;
-                }
-
-                .btn-toggle-status-right {
-                    right: -10px;
-                }
-                
-                .btn-toggle-status {
-                    position: absolute;
-                    top: -5px;
-                    padding: 2px 10px;
-                    line-height: 1em;
-                    height: 18px;
-                    border: none;
-                    font-size: 14px;
-                    text-transform: none;
-                    color: #999;
-                }
-            `}</style>
-		</>
+		</div>
 	);
 };
 
