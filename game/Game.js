@@ -1,4 +1,4 @@
-const Player = require("./Player");
+const Player = require("../server/Player");
 
 const Locations = require("./Locations");
 

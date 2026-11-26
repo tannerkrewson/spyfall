@@ -1,4 +1,4 @@
-const Game = require("./Game");
+const Game = require("../game/Game");
 
 class Spyfall {
 	constructor(isDevMode) {
