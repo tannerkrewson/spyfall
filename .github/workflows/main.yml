@@ -3,7 +3,7 @@ name: Test and deploy Spyfall
 on:
   pull_request:
   push:
-    branches: [main, nova-migration]
+    branches: [main]
   workflow_dispatch:
 
 permissions:
