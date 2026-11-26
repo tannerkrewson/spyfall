@@ -29,7 +29,8 @@ Looking ahead, I'd like to eventually redo all of the stylings with a React comp
 ## Development
 
 Use the Node.js version in `.node-version`, then run `npm ci` and `npm run dev`.
-Vite prints the local URL. Run `npm test` for the round and artifact tests, and
+Vite prints the local URL. Run `npx playwright install chromium` once, then run
+`npm test` for game, build, and browser tests. Run
 `npm run lint` for Oxlint. Run `npx lefthook install` to enable the pre-commit hook.
 
 `npm run build` produces the GitHub Pages site in `dist/`. To test the game in

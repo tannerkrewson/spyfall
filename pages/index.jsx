@@ -8,7 +8,7 @@ export default function Home() {
 		<div className="main-menu">
 			<h3>{t("ui.welcome to spyfall")}</h3>
 			<hr />
-			<div className="button-container">
+			<div className="button-container landing-actions">
 				<a className="button btn-large" href="https://rocketcrab.com/transfer/tk-spyfall">
 					Play in Rocketcrab
 				</a>

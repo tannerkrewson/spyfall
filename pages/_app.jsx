@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from "react";
+import React, { useState } from "react";
 import Page from "../components/Page";
 import { I18nProvider } from "../locales";
 
@@ -12,15 +12,24 @@ import "../styles/dark.scss";
 
 export default function App({ children }) {
 	const [darkModeActive, setDark] = useState(
-		() => matchMedia("(prefers-color-scheme: dark)").matches,
+		() => document.documentElement.dataset.theme === "dark",
 	);
-	useEffect(() => {
-		document.body.classList.toggle("dark", darkModeActive);
-	}, [darkModeActive]);
+
+	function toggleTheme() {
+		const dark = !darkModeActive;
+		const theme = dark ? "dark" : "light";
+		document.documentElement.dataset.theme = theme;
+		setDark(dark);
+		try {
+			localStorage.setItem("spyfall:theme", theme);
+		} catch {
+			// The theme still applies in frames where storage is unavailable.
+		}
+	}
 
 	return (
 		<I18nProvider>
-			<Page darkModeActive={darkModeActive} onThemeToggle={() => setDark(!darkModeActive)}>
+			<Page darkModeActive={darkModeActive} onThemeToggle={toggleTheme}>
 				{children}
 			</Page>
 		</I18nProvider>

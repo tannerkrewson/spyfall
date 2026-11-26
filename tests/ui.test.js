@@ -1,0 +1,149 @@
+import { mkdtemp, rm } from "node:fs/promises";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
+import { chromium } from "playwright";
+import { build, preview } from "vite";
+import { afterAll, beforeAll, expect, test } from "vitest";
+
+let outDir, server, browser, base;
+
+beforeAll(async () => {
+	outDir = await mkdtemp(join(tmpdir(), "spyfall-ui-"));
+	const config = { logLevel: "error", build: { outDir } };
+	await build(config);
+	await build({ ...config, mode: "nova" });
+	server = await preview({
+		logLevel: "error",
+		preview: { port: 0, host: "127.0.0.1" },
+		build: { outDir },
+	});
+	base = `http://127.0.0.1:${server.httpServer.address().port}/spyfall/`;
+	browser = await chromium.launch();
+}, 20_000);
+
+afterAll(async () => {
+	await browser?.close();
+	await server?.close();
+	if (outDir) await rm(outDir, { recursive: true, force: true });
+});
+
+test("shows legible, separated landing links at phone and desktop widths", async () => {
+	for (const width of [390, 1000]) {
+		const page = await browser.newPage({ colorScheme: "dark", viewport: { width, height: 800 } });
+		try {
+			await page.goto(base);
+			const links = page.locator(".main-menu a.button");
+			await links.first().waitFor();
+			const [play, rules] = await links.evaluateAll((elements) =>
+				elements.map((link) => {
+					const { x, y, width, height } = link.getBoundingClientRect();
+					return { x, y, width, height, color: getComputedStyle(link).color };
+				}),
+			);
+			expect(play.color).toBe("rgb(255, 255, 255)");
+			expect(rules.color).toBe(play.color);
+			expect(rules.x >= play.x + play.width + 8 || rules.y >= play.y + play.height + 8).toBe(true);
+			expect(Math.max(play.x + play.width, rules.x + rules.width)).toBeLessThanOrEqual(width);
+		} finally {
+			await page.close();
+		}
+	}
+});
+
+test("applies the saved dark theme before the next page's app script loads", async () => {
+	const page = await browser.newPage({ colorScheme: "light" });
+	try {
+		await page.goto(base);
+		await page.getByRole("button", { name: "Switch to Dark Mode" }).click();
+		await page.route("**/assets/*.js", (route) => route.abort());
+		await page.getByRole("link", { name: "How to Play" }).click();
+		await page.waitForURL("**/how-to-play.html");
+		await page.waitForLoadState("domcontentloaded");
+		expect(await page.locator("#root").textContent()).toBe("");
+		expect(
+			await page.locator("html").evaluate((root) => getComputedStyle(root).backgroundColor),
+		).toBe("rgb(18, 18, 18)");
+	} finally {
+		await page.close();
+	}
+});
+
+test("separates the lobby settings from the roster and renders translated round labels", async () => {
+	const page = await browser.newPage({
+		locale: "en-US",
+		colorScheme: "dark",
+		viewport: { width: 390, height: 800 },
+	});
+	try {
+		await page.addInitScript(() => {
+			const players = ["Ada", "Bea", "Cam"].map((name) => ({
+				id: name,
+				name,
+				connected: true,
+				isFirst: false,
+			}));
+			let view = {
+				status: "lobby",
+				players,
+				currentRoundNum: 0,
+				settings: { locationPack: "spyfall1", timeLimit: 8, includeAllSpy: false },
+				AVAILABLE_LOCATION_PACKS: [{ id: "spyfall1", name: "Spyfall 1" }],
+			};
+			let update;
+			const noop = () => () => {};
+			window.nova = {
+				player: players[0],
+				leaderId: players[0].id,
+				connectionStatus: "connected",
+				defineGame() {},
+				ready() {},
+				onStart: noop,
+				onEnd: noop,
+				onConnectionChange: noop,
+				onError: noop,
+				state: {
+					get: () => view,
+					onChange: (handler) => {
+						update = handler;
+						return () => {};
+					},
+				},
+				async dispatch({ type }) {
+					if (type !== "startGame") throw new Error(`Unexpected action: ${type}`);
+					players[0].isFirst = true;
+					view = {
+						...view,
+						status: "ingame",
+						currentRoundNum: 1,
+						timeLeft: 480,
+						me: { ...players[0], role: "locations.roles.movie studio.camera man" },
+						location: { name: "locations.movie studio" },
+						locationList: ["locations.airplane", "locations.movie studio", "All players are spies"],
+					};
+					update(view);
+				},
+			};
+		});
+		await page.goto(new URL("game.html", base).href);
+		await page.getByRole("button", { name: "Game Settings" }).click();
+		await page.getByLabel("Location Pack:").waitFor();
+		const roster = await page.locator(".lobby-player-list li").last().boundingBox();
+		const settings = await page.getByRole("button", { name: "Game Settings" }).boundingBox();
+		expect.soft(settings.y - roster.y - roster.height).toBeGreaterThanOrEqual(8);
+		await page.getByRole("button", { name: "Start Game" }).click();
+		await page.locator(".current-location-name").waitFor();
+		expect.soft(await page.locator(".current-location-name").textContent()).toBe("Movie Studio");
+		expect.soft(await page.locator(".current-role-name").textContent()).toBe("Camera Man");
+		expect
+			.soft(await page.locator(".location-list li").allTextContents())
+			.toEqual(["Airplane", "Movie Studio", "All players are spies"]);
+		await page.locator(".language-select").selectOption("es");
+		await page
+			.locator(".current-location-name")
+			.getByText("Estudio de Cine")
+			.waitFor({ timeout: 1000 });
+		expect(await page.locator(".current-role-name").textContent()).toBe("Camarógrafo/a");
+	} finally {
+		await page.close();
+	}
+});
