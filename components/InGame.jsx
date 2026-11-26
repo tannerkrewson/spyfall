@@ -1,54 +1,14 @@
-import React, { useState, useEffect } from "react";
-import Router from "next/router";
+import React from "react";
 import Swal from "sweetalert2";
 
 import StrikeableBox from "./StrikeableBox";
-import { logEvent } from "../utils/analytics";
-import AccessCode from "./AccessCode";
 import HideableContainer from "./HideableContainer";
-import { useCurrentLocale, useI18n } from "../locales";
+import { useI18n } from "../locales";
 
-const InGame = ({ gameState, socket, isRocketcrab }) => {
-	const {
-		me,
-		location,
-		locationList,
-		players,
-		timeLeft: latestServerTimeLeft,
-		timePaused,
-		settings,
-	} = gameState;
+const InGame = ({ gameState, dispatch, isLeader }) => {
+	const { me, location, locationList, players, timeLeft, timePaused, settings } = gameState;
 
-	const [timeLeft, setTimeLeft] = useState(latestServerTimeLeft);
 	const t = useI18n();
-	const lang = useCurrentLocale();
-
-	useEffect(() => {
-		logEvent("player-roundCount", gameState.currentRoundNum + 1);
-		logEvent("player-language", lang);
-	}, []);
-
-	useEffect(() => {
-		let interval = null;
-		if (!timePaused) {
-			interval = setInterval(() => {
-				if (timeLeft <= 0) {
-					clearInterval(interval);
-					setTimeLeft(0);
-					if (gameState.players[0].name === me.name) {
-						logEvent("timerExpired", true);
-					}
-					return;
-				}
-				setTimeLeft((timeLeft) => timeLeft - 1);
-			}, 1000);
-		} else if (timePaused && timeLeft !== 0) {
-			clearInterval(interval);
-		}
-		return () => clearInterval(interval);
-	}, [timePaused, timeLeft]);
-
-	useEffect(() => setTimeLeft(latestServerTimeLeft), [latestServerTimeLeft]);
 
 	const isSpy = me.role === "spy";
 	const firstPlayer = players.find((player) => player.isFirst);
@@ -61,8 +21,7 @@ const InGame = ({ gameState, socket, isRocketcrab }) => {
 	const handleTogglePause = () => {
 		if (timeExpired) return;
 
-		socket.emit("togglePause");
-		logEvent("togglePause", true);
+		dispatch("togglePause");
 	};
 
 	return (
@@ -71,9 +30,7 @@ const InGame = ({ gameState, socket, isRocketcrab }) => {
 				<div style={{ marginBottom: "1em" }} onClick={handleTogglePause}>
 					<h4
 						className={
-							"game-countdown " +
-							(timeExpired ? "finished " : " ") +
-							(timePaused ? "paused" : "")
+							"game-countdown " + (timeExpired ? "finished " : " ") + (timePaused ? "paused" : "")
 						}
 						style={{ marginBottom: "0.25em" }}
 					>
@@ -86,14 +43,10 @@ const InGame = ({ gameState, socket, isRocketcrab }) => {
 				</div>
 			)}
 
-			{!isRocketcrab && <AccessCode code={gameState.code} />}
-
 			<HideableContainer title={"Your Role"} initialHidden={false}>
 				<div className="status-container-content">
 					{isSpy && (
-						<div className="player-status player-status-spy">
-							{t("ui.you are the spy")}
-						</div>
+						<div className="player-status player-status-spy">{t("ui.you are the spy")}</div>
 					)}
 					{!isSpy && (
 						<>
@@ -105,9 +58,7 @@ const InGame = ({ gameState, socket, isRocketcrab }) => {
 							></div>
 
 							<div className="current-location">
-								<div className="current-location-header">
-									{t("ui.the location")}:{" "}
-								</div>
+								<div className="current-location-header">{t("ui.the location")}: </div>
 								<div className="current-location-name">{t(location.name)}</div>
 							</div>
 
@@ -120,18 +71,16 @@ const InGame = ({ gameState, socket, isRocketcrab }) => {
 				</div>
 			</HideableContainer>
 
-			{me.isFirst && (
-				<div className="red-text">You will ask the first question.</div>
-			)}
-			{!me.isFirst && (
+			{me.isFirst && <div className="red-text">You will ask the first question.</div>}
+			{!me.isFirst && firstPlayer && (
 				<div>The first question will be asked by {firstPlayer.name}.</div>
 			)}
 
 			<h5>{t("ui.players")}</h5>
 			<ul className="ingame-player-list">
-				{players.map((player, i) => (
-					<StrikeableBox key={i}>
-						{player.name && player.name}
+				{players.map((player) => (
+					<StrikeableBox key={player.id}>
+						{player.name}
 						{!player.name && <i>Joining...</i>}
 						{player.isFirst && (
 							<div
@@ -153,31 +102,16 @@ const InGame = ({ gameState, socket, isRocketcrab }) => {
 				))}
 			</ul>
 
-			<div className="button-container">
-				<button
-					className="btn-end"
-					onClick={() =>
-						popup(t("ui.end game"), t("ui.back"), () => socket.emit("endGame"))
-					}
-				>
-					{t("ui.end game")}
-				</button>
-				{!isRocketcrab && (
+			{isLeader && (
+				<div className="button-container">
 					<button
-						className="btn-leave"
-						onClick={() =>
-							popup(t("ui.leave game"), t("ui.back"), () => {
-								//prevents a redirect back to /[gameCode]
-								socket.off("disconnect");
-
-								Router.push("/");
-							})
-						}
+						className="btn-end"
+						onClick={() => popup(t("ui.end game"), t("ui.back"), () => dispatch("endGame"))}
 					>
-						{t("ui.leave game")}
+						{t("ui.end game")}
 					</button>
-				)}
-			</div>
+				</div>
+			)}
 		</div>
 	);
 };

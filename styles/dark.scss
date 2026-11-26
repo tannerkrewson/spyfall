@@ -1,0 +1,48 @@
+body.dark {
+	background-color: #121212;
+	color: white;
+	transition: background-color 0.2s linear;
+}
+
+body.dark .footer,
+body.dark .language-list {
+	color: #ddd;
+}
+body.dark button:hover,
+body.dark button:active,
+body.dark button:focus,
+body.dark .swal2-container .swal2-title {
+	color: white;
+}
+body.dark .swal2-container .swal2-popup {
+	background-color: #222;
+}
+body.dark button:active {
+	background-color: #555;
+}
+body.dark button {
+	background-color: #222;
+	color: white;
+	border-color: #aaa;
+	transition: background-color 0.2s linear;
+}
+
+body.dark input[type="text"],
+body.dark select,
+body.dark .box,
+body.dark .lobby-player-list > .player-box {
+	border-color: #aaa !important;
+	background-color: #333 !important;
+	color: white !important;
+}
+body.dark .game-countdown {
+	color: #ddd;
+}
+body.dark .access-code,
+body.dark .access-code > span {
+	color: #fff;
+}
+body.dark .box-striked {
+	background-color: #333 !important;
+	color: grey !important;
+}

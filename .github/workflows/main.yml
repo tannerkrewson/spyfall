@@ -1,39 +1,45 @@
-name: Build deployment image off-host
+name: Test and deploy Spyfall
 
 on:
+  pull_request:
   push:
-    branches:
-      - prod
+    branches: [main, nova-migration]
   workflow_dispatch:
 
 permissions:
   contents: read
 
-concurrency:
-  group: spyfall-offhost-image
-  cancel-in-progress: false
-
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
-      - name: Install Podman if unavailable
-        run: |
-          if ! command -v podman >/dev/null; then
-            sudo apt-get update
-            sudo apt-get install -y podman
-          fi
-      - name: Build and smoke-test committed source off-host
-        run: bash scripts/build-image.sh "$GITHUB_WORKSPACE/.local-build-artifacts/ci-image"
-      - uses: actions/upload-artifact@v4
+      - uses: actions/setup-node@v4
         with:
-          name: spyfall-image-${{ github.sha }}
-          path: .local-build-artifacts/ci-image/
-          include-hidden-files: true
-          compression-level: 0
-          retention-days: 7
+          node-version-file: .node-version
+          cache: npm
+      - run: npm ci
+      - run: npm run lint
+      - run: npm run build
+      - run: npm test
+      - uses: actions/upload-pages-artifact@v3
+        if: github.event_name != 'pull_request'
+        with:
+          path: dist
 
-# Build/artifact only. Never push source to Dokku or compile on the shared host.
-# Deploy a reviewed artifact using scripts/deploy-image.sh in an exclusive slot.
+  deploy:
+    if: github.event_name != 'pull_request'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    concurrency:
+      group: github-pages
+      cancel-in-progress: false
+    steps:
+      - uses: actions/deploy-pages@v4
+        id: deployment

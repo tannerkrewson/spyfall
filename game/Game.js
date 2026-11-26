@@ -71,13 +71,15 @@ export const game = {
 		setTimeLimit(state, context, minutes) {
 			requireLeader(context);
 			requireLobby(state);
-			if (!Number.isInteger(minutes) || minutes < 0 || minutes > 60) throw new Error("Choose a time from 0 to 60 minutes.");
+			if (!Number.isInteger(minutes) || minutes < 0 || minutes > 60)
+				throw new Error("Choose a time from 0 to 60 minutes.");
 			state.settings.timeLimit = minutes;
 		},
 		setLocationPack(state, context, packId) {
 			requireLeader(context);
 			requireLobby(state);
-			if (!Locations.AVAILABLE_LOCATION_PACKS.some(({ id }) => id === packId)) throw new Error("Unknown location pack.");
+			if (!Locations.AVAILABLE_LOCATION_PACKS.some(({ id }) => id === packId))
+				throw new Error("Unknown location pack.");
 			state.settings.locationPack = packId;
 		},
 		setIncludeAllSpy(state, context, enabled) {
@@ -119,8 +121,14 @@ export const game = {
 		const { locationPack, includeAllSpy } = state.settings;
 		return {
 			me: me ?? null,
-			players: state.players.map(({ id, name, isFirst, connected }) => ({ id, name, isFirst, connected })),
-			location: state.location && me?.role && me.role !== "spy" ? { name: state.location.name } : null,
+			players: state.players.map(({ id, name, isFirst, connected }) => ({
+				id,
+				name,
+				isFirst,
+				connected,
+			})),
+			location:
+				state.location && me?.role && me.role !== "spy" ? { name: state.location.name } : null,
 			locationList: Locations.getLocationListFromPack(locationPack, includeAllSpy),
 			status: state.location ? "ingame" : "lobby",
 			timeLeft: state.timeLeft === null ? null : Math.ceil(state.timeLeft),

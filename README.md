@@ -1,6 +1,6 @@
 # Spyfall
 
-**Play now: [spyfall.tannerkrewson.com](https://spyfall.tannerkrewson.com/)**
+**Play now: [tannerkrewson.com/spyfall](https://www.tannerkrewson.com/spyfall/)**
 
 (formerly spyfall.meteor.com and spyfall.crabhat.com)
 
@@ -28,16 +28,10 @@ Looking ahead, I'd like to eventually redo all of the stylings with a React comp
 
 ## Development
 
-#### Instructions
+Use the Node.js version in `.node-version`, then run `npm ci` and `npm run dev`.
+Vite prints the local URL. Run `npm test` for the round and artifact tests, and
+`npm run lint` for Oxlint. Run `npx lefthook install` to enable the pre-commit hook.
 
-1. Install [Node.js](https://nodejs.org/) 22.23.4 (pinned in `.node-version`; with mise, run `mise install node@22.23.4` and prefix commands with `mise exec node@22.23.4 --`)
-2. `npm ci`
-3. `npm run dev`
-4. Open `localhost:3000` in your browser
-5. Create any pull requests against the `dev` branch
-6. To deploy, `npm run build` then `npm start`
-
-#### Tips
-
-- To change the default port, set the `PORT` environment variable
-- If you set the `NODE_ENV` environment variable to `development`, you can use the link `localhost:3000/ffff` to automatically join a development game. This helps speed up debugging.
+`npm run build` produces the GitHub Pages site in `dist/`. To test the game in
+Rocketcrab Nova, paste `dist/game.html` into the Nova editor. The game uses the
+party for player identities and multiplayer state.

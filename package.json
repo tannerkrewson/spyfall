@@ -3,36 +3,28 @@
 	"version": "0.1.0",
 	"private": true,
 	"scripts": {
-		"dev": "nodemon server.js",
-		"build": "next build",
-		"start": "NODE_ENV=production node server.js",
-		"prepare": "husky",
-		"test": "vitest run"
+		"dev": "vite",
+		"build": "vite build && vite build --mode nova",
+		"test": "vitest run",
+		"lint": "oxlint . --deny-warnings",
+		"format": "oxfmt"
 	},
 	"dependencies": {
-		"@fontsource/open-sans": "^5.0.28",
-		"@fontsource/raleway": "^5.0.19",
-		"body-parser": "^1.20.2",
-		"esm": "^3.2.25",
-		"express": "^4.19.2",
-		"next": "^14.2.5",
-		"next-dark-mode": "^3.0.0",
-		"next-international": "^1.2.4",
-		"nookies": "^2.5.2",
-		"react": "^18.3.1",
-		"react-dom": "^18.3.1",
-		"react-ga4": "^2.1.0",
-		"sass": "^1.77.8",
+		"@fontsource/open-sans": "^5.3.0",
+		"@fontsource/raleway": "^5.3.0",
+		"react": "^19.3.1",
+		"react-dom": "^19.3.1",
 		"skeleton-css": "^2.0.4",
-		"socket.io": "^4.7.5",
-		"socket.io-client": "^4.7.5",
-		"sweetalert2": "^11.12.3"
+		"sweetalert2": "^11.26.26"
 	},
 	"devDependencies": {
-		"husky": "^9.1.3",
-		"nodemon": "^3.1.4",
-		"prettier": "^3.3.3",
-		"pretty-quick": "^4.0.0",
+		"@vitejs/plugin-react": "^6.3.0",
+		"lefthook": "^2.2.4",
+		"oxfmt": "^0.80.0",
+		"oxlint": "^1.95.0",
+		"sass": "^1.108.2",
+		"vite": "^8.4.0",
+		"vite-plugin-singlefile": "^2.3.4",
 		"vitest": "^5.1.2"
 	},
 	"engines": {

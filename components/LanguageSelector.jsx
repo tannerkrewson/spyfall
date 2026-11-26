@@ -8,7 +8,7 @@ const LanguageSelector = () => {
 	const changeLocale = useChangeLocale();
 
 	const onLanguageChange = (langCode) => {
-		const a = changeLocale(langCode);
+		changeLocale(langCode);
 	};
 
 	return (
@@ -31,7 +31,10 @@ const LanguageSelector = () => {
 							className="btn-set-language"
 							href="#"
 							data-language="code"
-							onClick={() => onLanguageChange(code)}
+							onClick={(event) => {
+								event.preventDefault();
+								onLanguageChange(code);
+							}}
 						>
 							{allLanguages[code]}
 						</a>
