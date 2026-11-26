@@ -70,7 +70,7 @@ test("navigates between home and rules without replacing the dark document", asy
 	const page = await browser.newPage({ colorScheme: "light" });
 	try {
 		await page.goto(base);
-		await page.getByRole("button", { name: "Switch to Dark Mode" }).click();
+		await page.getByLabel("Theme").selectOption("dark");
 		const navigations = [];
 		await page.route("**/spyfall/**", async (route) => {
 			if (route.request().isNavigationRequest()) navigations.push(route.request().url());
@@ -95,6 +95,27 @@ test("navigates between home and rules without replacing the dark document", asy
 		expect(
 			await page.locator("html").evaluate((root) => getComputedStyle(root).backgroundColor),
 		).toBe("rgb(18, 18, 18)");
+	} finally {
+		await page.close();
+	}
+});
+
+test("theme defaults to Auto, follows system changes, and honors explicit choices", async () => {
+	const page = await browser.newPage({ colorScheme: "light" });
+	try {
+		await page.goto(base);
+		const picker = page.getByLabel("Theme");
+		await picker.waitFor();
+		expect(await picker.inputValue()).toBe("auto");
+		await page.emulateMedia({ colorScheme: "dark" });
+		await page.locator('html[data-theme="dark"]').waitFor();
+		await picker.selectOption("light");
+		await page.locator('html[data-theme="light"]').waitFor();
+		await page.reload();
+		expect(await picker.inputValue()).toBe("light");
+		await picker.selectOption("auto");
+		await page.locator('html[data-theme="dark"]').waitFor();
+		expect(await page.evaluate(() => localStorage.getItem("spyfall:theme"))).toBeNull();
 	} finally {
 		await page.close();
 	}

@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
 import Page from "../components/Page";
 import { I18nProvider } from "../locales";
 
@@ -10,26 +10,46 @@ import "skeleton-css/css/skeleton.css";
 import "../styles/styles.scss";
 import "../styles/dark.scss";
 
-export default function App({ children }) {
-	const [darkModeActive, setDark] = useState(
-		() => document.documentElement.dataset.theme === "dark",
-	);
+const themeKey = "spyfall:theme";
 
-	function toggleTheme() {
-		const dark = !darkModeActive;
-		const theme = dark ? "dark" : "light";
-		document.documentElement.dataset.theme = theme;
-		setDark(dark);
+function readTheme() {
+	try {
+		const saved = localStorage.getItem(themeKey);
+		if (saved === "dark" || saved === "light") return saved;
+	} catch {
+		// Storage may be unavailable in embedded frames.
+	}
+	return "auto";
+}
+
+export default function App({ children }) {
+	const [theme, setTheme] = useState(readTheme);
+
+	useEffect(() => {
+		const system = matchMedia("(prefers-color-scheme: dark)");
+		const apply = () => {
+			document.documentElement.dataset.theme =
+				theme === "auto" ? (system.matches ? "dark" : "light") : theme;
+		};
+		apply();
+		if (theme !== "auto") return;
+		system.addEventListener("change", apply);
+		return () => system.removeEventListener("change", apply);
+	}, [theme]);
+
+	function changeTheme(value) {
+		setTheme(value);
 		try {
-			localStorage.setItem("spyfall:theme", theme);
+			if (value === "auto") localStorage.removeItem(themeKey);
+			else localStorage.setItem(themeKey, value);
 		} catch {
-			// The theme still applies in frames where storage is unavailable.
+			// The selected theme still applies in this frame.
 		}
 	}
 
 	return (
 		<I18nProvider>
-			<Page darkModeActive={darkModeActive} onThemeToggle={toggleTheme}>
+			<Page theme={theme} onThemeChange={changeTheme}>
 				{children}
 			</Page>
 		</I18nProvider>

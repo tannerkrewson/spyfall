@@ -3,7 +3,7 @@ import { useCurrentLocale } from "../locales";
 import LanguageSelector from "./LanguageSelector";
 import Footer from "./Footer";
 
-const Page = ({ children, onThemeToggle, darkModeActive }) => {
+const Page = ({ children, theme, onThemeChange }) => {
 	const lang = useCurrentLocale();
 	const dir = ["ar", "fa", "he"].includes(lang) ? "rtl" : "ltr";
 	return (
@@ -11,9 +11,16 @@ const Page = ({ children, onThemeToggle, darkModeActive }) => {
 			<div className="main-content">
 				{children}
 				<hr />
-				<button className="btn-small" onClick={onThemeToggle} style={{ marginBottom: "1.5em" }}>
-					Switch to {darkModeActive ? "Light" : "Dark"} Mode
-				</button>
+				<div className="theme-control">
+					<label>
+						<span>Theme</span>
+						<select value={theme} onChange={(event) => onThemeChange(event.target.value)}>
+							<option value="auto">Auto</option>
+							<option value="light">Light</option>
+							<option value="dark">Dark</option>
+						</select>
+					</label>
+				</div>
 				<LanguageSelector />
 				<Footer />
 			</div>

@@ -126,8 +126,26 @@ body:has(.spyfall-home) .main-content > hr {
 	display: none;
 }
 
-body:has(.spyfall-home) .main-content > button {
-	text-transform: none;
+.theme-control {
+	display: flex;
+	justify-content: center;
+	margin-bottom: 1.5em;
+}
+
+.theme-control label {
+	display: flex;
+	align-items: center;
+	gap: 0.75em;
+	margin: 0;
+	font-size: 0.875em;
+	font-weight: 500;
+}
+
+.theme-control select {
+	min-height: 32px;
+	height: auto;
+	margin: 0;
+	font: inherit;
 }
 
 .adspace {
