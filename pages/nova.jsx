@@ -23,7 +23,12 @@ function Spyfall() {
 			nova.onConnectionChange(setConnection),
 			nova.onError(({ message }) => setError(message)),
 		];
-		nova.ready();
+		try {
+			nova.ready();
+		} catch (error) {
+			// A reloaded frame can receive the start event before React mounts.
+			if (error?.code !== "already_started") throw error;
+		}
 		return () => unsubscribe.forEach((stop) => stop());
 	}, []);
 

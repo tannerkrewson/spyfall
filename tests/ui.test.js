@@ -91,12 +91,19 @@ test("separates the lobby settings from the roster and renders translated round 
 			};
 			let update;
 			const noop = () => () => {};
+			const resume = sessionStorage.getItem("test-spyfall-resume");
+			if (resume) view = JSON.parse(resume);
 			window.nova = {
 				player: players[0],
 				leaderId: players[0].id,
 				connectionStatus: "connected",
 				defineGame() {},
-				ready() {},
+				ready() {
+					if (resume)
+						throw Object.assign(new Error("nova.ready() is not available after the game starts."), {
+							code: "already_started",
+						});
+				},
 				onStart: noop,
 				onEnd: noop,
 				onConnectionChange: noop,
@@ -120,6 +127,7 @@ test("separates the lobby settings from the roster and renders translated round 
 						location: { name: "locations.movie studio" },
 						locationList: ["locations.airplane", "locations.movie studio", "All players are spies"],
 					};
+					sessionStorage.setItem("test-spyfall-resume", JSON.stringify(view));
 					update(view);
 				},
 			};
@@ -143,6 +151,13 @@ test("separates the lobby settings from the roster and renders translated round 
 			.getByText("Estudio de Cine")
 			.waitFor({ timeout: 1000 });
 		expect(await page.locator(".current-role-name").textContent()).toBe("Camarógrafo/a");
+		const errors = [];
+		page.on("pageerror", (error) => errors.push(error.message));
+		await page.reload();
+		await page.locator(".current-role-name").waitFor({ timeout: 2000 });
+		expect(await page.locator(".current-role-name").textContent()).toBe("Camera Man");
+		expect(await page.locator(".game-countdown").textContent()).toBe("8:00");
+		expect(errors).toEqual([]);
 	} finally {
 		await page.close();
 	}
