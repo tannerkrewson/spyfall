@@ -32,7 +32,7 @@ test("shows legible, separated landing links at phone and desktop widths", async
 		const page = await browser.newPage({ colorScheme: "dark", viewport: { width, height: 800 } });
 		try {
 			await page.goto(base);
-			const links = page.locator(".main-menu a.button");
+			const links = page.locator(".landing-actions a");
 			await links.first().waitFor();
 			const [play, rules] = await links.evaluateAll((elements) =>
 				elements.map((link) => {
@@ -41,7 +41,7 @@ test("shows legible, separated landing links at phone and desktop widths", async
 				}),
 			);
 			expect(play.color).toBe("rgb(255, 255, 255)");
-			expect(rules.color).toBe(play.color);
+			expect(rules.color).toBe("rgb(255, 255, 255)");
 			expect(rules.x >= play.x + play.width + 8 || rules.y >= play.y + play.height + 8).toBe(true);
 			expect(Math.max(play.x + play.width, rules.x + rules.width)).toBeLessThanOrEqual(width);
 		} finally {
@@ -50,15 +50,31 @@ test("shows legible, separated landing links at phone and desktop widths", async
 	}
 });
 
-test("applies the saved dark theme before the next page's app script loads", async () => {
+test("navigates between home and rules without replacing the dark document", async () => {
 	const page = await browser.newPage({ colorScheme: "light" });
 	try {
 		await page.goto(base);
 		await page.getByRole("button", { name: "Switch to Dark Mode" }).click();
-		await page.route("**/assets/*.js", (route) => route.abort());
+		const navigations = [];
+		await page.route("**/spyfall/**", async (route) => {
+			if (route.request().isNavigationRequest()) navigations.push(route.request().url());
+			await route.continue();
+		});
 		await page.getByRole("link", { name: "How to Play" }).click();
 		await page.waitForURL("**/how-to-play.html");
-		await page.waitForLoadState("domcontentloaded");
+		await page.getByRole("heading", { name: "How to Play Spyfall" }).waitFor();
+		await page.getByRole("link", { name: "Back to Spyfall" }).click();
+		await page.getByRole("heading", { name: "Spyfall", exact: true }).waitFor();
+		await page.goBack();
+		await page.getByRole("heading", { name: "How to Play Spyfall" }).waitFor();
+		expect(navigations).toEqual([]);
+		expect(
+			await page.locator("html").evaluate((root) => getComputedStyle(root).backgroundColor),
+		).toBe("rgb(18, 18, 18)");
+
+		await page.unroute("**/spyfall/**");
+		await page.route("**/assets/*.js", (route) => route.abort());
+		await page.reload();
 		expect(await page.locator("#root").textContent()).toBe("");
 		expect(
 			await page.locator("html").evaluate((root) => getComputedStyle(root).backgroundColor),

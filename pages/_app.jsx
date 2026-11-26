@@ -10,7 +10,7 @@ import "skeleton-css/css/skeleton.css";
 import "../styles/styles.scss";
 import "../styles/dark.scss";
 
-export default function App({ children }) {
+export default function App({ children, compact }) {
 	const [darkModeActive, setDark] = useState(
 		() => document.documentElement.dataset.theme === "dark",
 	);
@@ -29,7 +29,7 @@ export default function App({ children }) {
 
 	return (
 		<I18nProvider>
-			<Page darkModeActive={darkModeActive} onThemeToggle={toggleTheme}>
+			<Page compact={compact} darkModeActive={darkModeActive} onThemeToggle={toggleTheme}>
 				{children}
 			</Page>
 		</I18nProvider>

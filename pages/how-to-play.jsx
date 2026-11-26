@@ -1,10 +1,10 @@
 import React from "react";
 
-const HowToPlay = () => {
+const HowToPlay = ({ navigate }) => {
 	return (
 		<>
 			<div className="main-menu">
-				<h3>How to Play Spyfall</h3>
+				<h3 tabIndex={-1}>How to Play Spyfall</h3>
 				<hr />
 				<div>
 					<p>
@@ -52,7 +52,7 @@ const HowToPlay = () => {
 					</p>
 				</div>
 			</div>
-			<a className="button" href="./">
+			<a className="button" href="./" onClick={navigate}>
 				Back to Spyfall
 			</a>
 		</>

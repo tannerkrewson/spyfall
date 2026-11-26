@@ -63,12 +63,57 @@ h5 {
 	margin-bottom: 16px;
 }
 
+.landing {
+	max-width: 44rem;
+	margin: clamp(4rem, 12vh, 10rem) auto 3rem;
+	text-align: center;
+
+	h1 {
+		font-size: clamp(4.8rem, 10vw, 7.6rem);
+		font-weight: 700;
+		margin-bottom: 1rem;
+	}
+
+	p {
+		max-width: 34rem;
+		margin: 0 auto 2.5rem;
+		line-height: 1.6;
+	}
+}
+
 .landing-actions {
 	display: flex;
 	flex-wrap: wrap;
 	align-items: center;
 	justify-content: center;
-	gap: 1rem;
+	gap: 1rem 2rem;
+}
+
+.landing .landing-play {
+	padding: 0.85rem 1.5rem;
+	border: 1px solid transparent;
+	border-radius: 0.6rem;
+	background: #a8233e;
+	color: white;
+	font-weight: 700;
+	text-decoration: none;
+
+	&:hover,
+	&:focus-visible {
+		background: #8f1d34;
+	}
+}
+
+.landing .landing-rules,
+.landing .landing-support {
+	color: inherit;
+	text-underline-offset: 0.2em;
+}
+
+.landing .landing-support {
+	display: inline-block;
+	margin-top: 2rem;
+	font-size: 0.85em;
 }
 
 .adspace {
